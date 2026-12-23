@@ -1,0 +1,1002 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>台灣出發便宜機票與連假監控儀表板</title>
+  <meta name="theme-color" content="#0284c7" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="機票監控" />
+  <link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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" />
+  <link rel="icon" type="image/png" sizes="180x180" href="data:image/png;base64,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" />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --primary: #0284c7;
+      --primary-hover: #0369a1;
+      --danger: #dc2626;
+      --danger-bg: #fef2f2;
+      --success: #059669;
+      --success-bg: #ecfdf5;
+      --warn: #d97706;
+      --warn-bg: #fffbeb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    header {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 22px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    }
+    .title-area h1 {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 700;
+    }
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+    .actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    button {
+      cursor: pointer;
+      border: none;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 9px 15px;
+      transition: all 0.15s ease;
+    }
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+    }
+    .btn-primary:hover { background: var(--primary-hover); }
+    .btn-primary:disabled { opacity: 0.6; cursor: wait; }
+    .btn-outline {
+      background: #fff;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .btn-outline:hover { background: #f1f5f9; }
+    .btn-line {
+      background: #06c755;
+      color: #fff;
+    }
+    .btn-line:hover { background: #05b04b; }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 12px;
+      margin: 16px 0;
+    }
+    .stat-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .stat-label { font-size: 12px; color: var(--muted); }
+    .stat-val { font-size: 22px; font-weight: 700; margin-top: 2px; }
+
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .tab-btn {
+      background: var(--card);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 10px 16px;
+      border-radius: 10px;
+    }
+    .tab-btn.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+
+    .filters {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+    .filter-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+    }
+    select, input[type="number"] {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 13px;
+      background: #fff;
+    }
+
+    .banner {
+      background: var(--warn-bg);
+      border: 1px solid #fde68a;
+      color: #92400e;
+      border-radius: 10px;
+      padding: 12px 16px;
+      margin-bottom: 14px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    .deal-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
+    }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+    .badge-drop { background: var(--danger-bg); color: var(--danger); }
+    .badge-new { background: var(--success-bg); color: var(--success); }
+    .badge-unchanged { background: #f1f5f9; color: var(--muted); }
+    .badge-strategy { background: #e0f2fe; color: #0369a1; }
+
+    .dest-title {
+      font-size: 18px;
+      font-weight: 700;
+      margin: 6px 0 2px;
+    }
+    .sub-info {
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .price-box {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+    .price-main {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+    .price-now {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--danger);
+    }
+    .price-old {
+      font-size: 13px;
+      color: var(--muted);
+      text-decoration: line-through;
+    }
+    .pkg-est {
+      font-size: 13px;
+      color: #334155;
+      margin-top: 4px;
+      font-weight: 600;
+    }
+    .card-details {
+      font-size: 13px;
+      color: #334155;
+      display: grid;
+      gap: 4px;
+    }
+    .card-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .card-actions a {
+      text-decoration: none;
+      flex: 1;
+      text-align: center;
+    }
+    .card-actions button {
+      flex: 1;
+    }
+
+    .table-wrap {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow-x: auto;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+    th, td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      white-space: nowrap;
+    }
+    th {
+      background: #f8fafc;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #0f172a;
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 14px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease;
+    }
+    .toast.show { opacity: 1; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="title-area">
+        <h1>✈️ 台灣出發便宜機票與連假監控儀表板</h1>
+        <div class="meta" id="lastUpdated">最後更新時間：載入中...</div>
+      </div>
+      <div class="actions" style="flex-wrap:wrap;">
+        <button class="btn-outline" id="settingsBtn" onclick="openSettingsModal()">⚙️ 主力/預算設定</button>
+        <button class="btn-outline" id="emailBtn" onclick="sendEmailReport()">📧 寄送 Gmail 報告</button>
+        <button class="btn-outline" id="refreshFreeBtn" onclick="manualRefresh('free')">🆓 免費更新 (促銷+AI，0搜尋額度)</button>
+        <button class="btn-primary" id="refreshATierBtn" onclick="manualRefresh('a_tier')">🔄 主力 5 城查價 (耗10次+AI)</button>
+        <button class="btn-outline" id="refreshBTierBtn" onclick="manualRefresh('b_tier')">🌏 其餘 13 城查價 (耗26次+AI)</button>
+        <button class="btn-outline" id="refreshReverseBtn" onclick="manualRefresh('reverse')">✈️ 連假反向/拆買查價</button>
+      </div>
+    </header>
+
+    <section class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-label">資料庫追蹤組合</div>
+        <div class="stat-val" id="statTotal">-</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">🔥 較歷史降價</div>
+        <div class="stat-val" style="color:var(--danger)" id="statDrops">-</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">✨ 全新低價組合</div>
+        <div class="stat-val" style="color:var(--success)" id="statNew">-</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">🎟️ 航空促銷情報</div>
+        <div class="stat-val" style="color:var(--primary)" id="statPromos">-</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">🔑 SerpApi 剩餘額度</div>
+        <div class="stat-val" id="statQuota">-</div>
+        <div id="statQuotaHint" style="font-size:12px;color:var(--muted);margin-top:4px;"></div>
+      </div>
+    </section>
+
+    <div id="aiSummaryBox" class="banner" style="display:none;background:#f0f9ff;border-color:#bae6fd;color:#0c4a6e;"></div>
+
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="alerts" onclick="switchTab('alerts', this)">🔥 最新降價與新低價</button>
+      <button class="tab-btn" data-tab="reverse" onclick="switchTab('reverse', this)">✈️ 連假反向票與拆買</button>
+      <button class="tab-btn" data-tab="promos" onclick="switchTab('promos', this)">🎟️ 本週航空促銷折扣碼</button>
+    </div>
+
+    <div class="filters" id="filterBar">
+      <div class="filter-group">
+        <label for="cityFilter">目的地城市：</label>
+        <select id="cityFilter" onchange="render()">
+          <option value="ALL">全部城市</option>
+          <option value="沖繩">沖繩 (OKA)</option>
+          <option value="福岡">福岡 (FUK)</option>
+          <option value="大阪">大阪 (KIX)</option>
+          <option value="東京成田">東京成田 (NRT)</option>
+          <option value="東京羽田">東京羽田 (HND)</option>
+          <option value="名古屋">名古屋 (NGO)</option>
+          <option value="熊本">熊本 (KMJ)</option>
+          <option value="仙台">仙台 (SDJ)</option>
+          <option value="函館">函館 (HKD)</option>
+          <option value="札幌">札幌 (CTS)</option>
+          <option value="首爾">首爾 (ICN)</option>
+          <option value="釜山">釜山 (PUS)</option>
+          <option value="曼谷">曼谷 (BKK)</option>
+          <option value="清邁">清邁 (CNX)</option>
+          <option value="峴港">峴港 (DAD)</option>
+          <option value="富國島">富國島 (PQC)</option>
+          <option value="胡志明市">胡志明市 (SGN)</option>
+          <option value="河內">河內 (HAN)</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="dateFilter">去回日期：</label>
+        <select id="dateFilter" onchange="render()">
+          <option value="ALL">全部日期</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="leaveFilter">請假天數：</label>
+        <select id="leaveFilter" onchange="render()">
+          <option value="ALL">不限</option>
+          <option value="0">0 天（免請假）</option>
+          <option value="1">1 天</option>
+          <option value="2">2 天</option>
+          <option value="3">3 天</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="budgetFilter">機票含稅上限 (NT$)：</label>
+        <input type="number" id="budgetFilter" value="20000" step="500" min="2000" max="50000" onchange="render()" />
+      </div>
+      <div class="filter-group">
+        <label for="sortFilter">排序：</label>
+        <select id="sortFilter" onchange="render()">
+          <option value="price_asc">機票最低優先</option>
+          <option value="pkg_asc">機＋酒總價最低</option>
+          <option value="leave_asc">請假天數最少</option>
+          <option value="drop_desc">降幅最大優先</option>
+        </select>
+      </div>
+      <label style="display:flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:#0369a1;cursor:pointer;">
+        <input type="checkbox" id="baggageToggle" onchange="render()" /> 🧳 統一含托運行李比價 (廉航+NT$1,800)
+      </label>
+    </div>
+
+    <div class="filters" id="singleSearchBar" style="background:#f8fafc;">
+      <strong style="font-size:13px;color:var(--primary);">🎯 單點精準查價 (耗1次，桃機+松機同查)：</strong>
+      <div class="filter-group">
+        <select id="singleCity">
+          <option value="KIX">大阪 (KIX)</option>
+          <option value="KMJ">熊本 (KMJ)</option>
+          <option value="FUK">福岡 (FUK)</option>
+          <option value="BKK">曼谷 (BKK)</option>
+          <option value="CNX">清邁 (CNX)</option>
+          <option value="OKA">沖繩 (OKA)</option>
+          <option value="NRT">東京成田 (NRT)</option>
+          <option value="HND">東京羽田 (HND)</option>
+          <option value="NGO">名古屋 (NGO)</option>
+          <option value="SDJ">仙台 (SDJ)</option>
+          <option value="HKD">函館 (HKD)</option>
+          <option value="CTS">札幌 (CTS)</option>
+          <option value="ICN">首爾 (ICN)</option>
+          <option value="PUS">釜山 (PUS)</option>
+          <option value="DAD">峴港 (DAD)</option>
+          <option value="PQC">富國島 (PQC)</option>
+          <option value="SGN">胡志明市 (SGN)</option>
+          <option value="HAN">河內 (HAN)</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="singleDep">去程：</label>
+        <input type="date" id="singleDep" value="2027-03-19" style="border:1px solid var(--border);border-radius:8px;padding:5px 8px;font-size:13px;" />
+      </div>
+      <div class="filter-group">
+        <label for="singleRet">回程：</label>
+        <input type="date" id="singleRet" value="2027-03-22" style="border:1px solid var(--border);border-radius:8px;padding:5px 8px;font-size:13px;" />
+      </div>
+      <label style="display:flex;align-items:center;gap:4px;font-size:13px;cursor:pointer;">
+        <input type="checkbox" id="singleNonstop" checked /> 僅直飛
+      </label>
+      <button class="btn-primary" id="singleSearchBtn" onclick="runSingleSearch()" style="padding:7px 14px;font-size:13px;">🎯 單點查價 (耗1次)</button>
+    </div>
+
+    <details style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:12px 16px;margin-bottom:16px;">
+      <summary style="cursor:pointer;font-weight:600;font-size:14px;color:var(--primary);">🆓 免消耗額度：18 城市 Google Flights 直達搜尋捷徑（點開直接跳官網查最新價）</summary>
+      <div id="freeLinksArea" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;"></div>
+    </details>
+
+    <div id="bannerArea"></div>
+    <div id="cardsArea" class="cards-grid"></div>
+    <div id="tableArea" class="table-wrap"></div>
+  </div>
+
+  <div id="settingsModal" style="display:none;position:fixed;inset:0;background:rgba(15,23,42,0.5);z-index:50;align-items:center;justify-content:center;padding:16px;">
+    <div style="background:#fff;border-radius:14px;max-width:640px;width:100%;max-height:85vh;overflow-y:auto;padding:22px;box-shadow:0 20px 40px rgba(0,0,0,0.2);">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+        <h3 style="margin:0;">⚙️ 主力城市與預算門檻設定</h3>
+        <button class="btn-outline" onclick="closeModal('settingsModal')" style="padding:4px 10px;">✕</button>
+      </div>
+      <p style="font-size:13px;color:var(--muted);margin-top:0;">勾選「A 級主力城市」與設定各城市含稅目標價（低於此價才發通知）：</p>
+      <div id="settingsGrid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px;margin-bottom:16px;"></div>
+      <div style="display:flex;justify-content:flex-end;gap:10px;">
+        <button class="btn-outline" onclick="closeModal('settingsModal')">取消</button>
+        <button class="btn-primary" id="saveSettingsBtn" onclick="saveSettingsModal()">💾 儲存設定</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="gmailModal" style="display:none;position:fixed;inset:0;background:rgba(15,23,42,0.5);z-index:50;align-items:center;justify-content:center;padding:16px;">
+    <div style="background:#fff;border-radius:14px;max-width:540px;width:100%;padding:22px;box-shadow:0 20px 40px rgba(0,0,0,0.2);">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+        <h3 style="margin:0;">📧 如何在本機啟用 Gmail 自動寄信？</h3>
+        <button class="btn-outline" onclick="closeModal('gmailModal')" style="padding:4px 10px;">✕</button>
+      </div>
+      <p style="font-size:14px;color:#334155;line-height:1.6;">
+        你目前打開的是從 Google Drive 下載的<strong>離線快照版</strong>，瀏覽器無法直接連線寄信。<br>
+        你可以選擇以下任一種方式：
+      </p>
+      <div style="background:#f8fafc;border:1px solid var(--border);border-radius:10px;padding:12px;font-size:13px;line-height:1.7;margin-bottom:14px;">
+        <strong>方法 A（免開伺服器，現在就能寄）：</strong><br>
+        點下方按鈕直接複製整理好的報告內容，貼進你的 Gmail 寄給同事！<br><br>
+        <strong>方法 B（啟用按鈕直接寄信）：</strong><br>
+        1. 解壓縮 <code>flight_monitor_project.zip</code><br>
+        2. 複製 <code>.env.example</code> 改名為 <code>.env</code>，填入 <code>GMAIL_USER</code> 與 16 位 <code>GMAIL_APP_PASSWORD</code><br>
+        3. 執行 <code>python server.py</code> 後開啟 <code>http://localhost:8765</code>
+      </div>
+      <div style="display:flex;justify-content:flex-end;gap:10px;">
+        <button class="btn-outline" onclick="closeModal('gmailModal')">關閉</button>
+        <button class="btn-primary" onclick="copyGmailDraft()">📋 一鍵複製報告內容（貼到 Gmail）</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast">已複製到剪貼簿！</div>
+
+  <script>
+    window.__EMBEDDED_DATA__ = {"last_updated": "2026-12-22T12:19:09+08:00", "mode": "live_serpapi", "api_quota": {"plan_name": "Free Plan", "searches_per_month": 250, "total_searches_left": 144, "this_month_usage": 106}, "ai_summary": "1. **最推薦入手方案**：首推**長榮航空飛曼谷**（2027/01/21-01/24），含行李總價 **NT$13,744**，請假 1 天（1/22），機＋酒總花費約 NT$17,944。距出發 30 天且為傳統航空直飛，價格合理、CP值最高，**建議現在直接買**。\n2. **廉航 vs 傳統航空／連假提醒**：泰越捷飛曼谷含行李後要 NT$15,039，**比傳統的長榮還貴**！買廉航反而吃虧。大阪線則可把握樂桃 228 連假請 1 天（NT$14,938），但須留意連假票價易漲，見合理價宜速下手。\n3. **揪團金句**： 「卡一個！長榮飛曼谷請假一天爽玩四天，含行李才13K起，有人要一起下班直奔機場嗎？」", "settings": {"a_tier_cities": ["KIX", "KMJ", "FUK", "BKK", "CNX"], "budgets": {"OKA": 8500, "FUK": 8500, "KIX": 8500, "NRT": 8500, "HND": 8500, "NGO": 8500, "KMJ": 8500, "SDJ": 8500, "HKD": 8500, "CTS": 8500, "ICN": 8500, "PUS": 8500, "BKK": 7500, "CNX": 7500, "DAD": 7500, "PQC": 7500, "SGN": 7500, "HAN": 7500}}, "destinations_meta": {"OKA": {"city": "沖繩", "country": "日本"}, "FUK": {"city": "福岡", "country": "日本"}, "KIX": {"city": "大阪", "country": "日本"}, "NRT": {"city": "東京成田", "country": "日本"}, "HND": {"city": "東京羽田", "country": "日本"}, "NGO": {"city": "名古屋", "country": "日本"}, "KMJ": {"city": "熊本", "country": "日本"}, "SDJ": {"city": "仙台", "country": "日本"}, "HKD": {"city": "函館", "country": "日本"}, "CTS": {"city": "札幌", "country": "日本"}, "ICN": {"city": "首爾", "country": "韓國"}, "PUS": {"city": "釜山", "country": "韓國"}, "BKK": {"city": "曼谷", "country": "泰國"}, "CNX": {"city": "清邁", "country": "泰國"}, "DAD": {"city": "峴港", "country": "越南"}, "PQC": {"city": "富國島", "country": "越南"}, "SGN": {"city": "胡志明市", "country": "越南"}, "HAN": {"city": "河內", "country": "越南"}}, "summary": {"total_scanned": 18, "price_drops_count": 0, "new_lows_count": 11, "unchanged_count": 7, "has_alerts": true, "fallback_top5_keys": []}, "records": [{"strategy": "短線週末請假", "strategy_label": "請 2 天小連假", "origin": "TPE", "destination": "KIX", "destination_city": "大阪", "country": "日本", "region": "jp_kr", "airline": "亞洲航空", "depart_date": "2027-01-08", "return_date": "2027-01-11", "depart_time": "15:40→19:30", "return_time": "依實際回程班次", "leave_days": 2, "leave_dates": ["2027-01-08", "2027-01-11"], "nights": 3, "price_twd": 8935, "original_roundtrip_twd": null, "baggage": "依航空公司票價規則（請於 Google Flights 確認）", "hotel_per_person_twd": 6300, "total_package_per_person_twd": 15235, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20KIX%20from%20TPE%20on%202027-01-08%20through%202027-01-11&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "短線週末請假|TPE-KIX|2027-01-08|2027-01-11|亞洲航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 8935, "drop_amount_twd": 0, "drop_pct": 0.0, "first_seen": "2026-12-11T17:21:55+00:00", "last_updated": "2026-12-11T17:21:55+00:00"}, {"strategy": "短線週末請假", "strategy_label": "請 2 天小連假", "origin": "TPE", "destination": "KIX", "destination_city": "大阪", "country": "日本", "region": "jp_kr", "airline": "捷星日本航空", "depart_date": "2027-01-08", "return_date": "2027-01-11", "depart_time": "18:15→21:45", "return_time": "依實際回程班次", "leave_days": 2, "leave_dates": ["2027-01-08", "2027-01-11"], "nights": 3, "price_twd": 8429, "original_roundtrip_twd": null, "baggage": "依航空公司票價規則（請於 Google Flights 確認）", "hotel_per_person_twd": 6300, "total_package_per_person_twd": 14729, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20KIX%20from%20TPE%20on%202027-01-08%20through%202027-01-11&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": true, "budget_twd": 8500, "key": "短線週末請假|TPE-KIX|2027-01-08|2027-01-11|捷星日本航空", "status": "price_drop", "previous_price_twd": 9009, "lowest_price_twd": 8429, "drop_amount_twd": 580, "drop_pct": 6.4, "first_seen": "2026-12-11T17:21:55+00:00", "last_updated": "2026-12-11T17:21:55+00:00"}, {"strategy": "短線週末請假", "strategy_label": "請 2 天小連假", "origin": "TPE", "destination": "KIX", "destination_city": "大阪", "country": "日本", "region": "jp_kr", "airline": "樂桃航空", "depart_date": "2027-01-08", "return_date": "2027-01-11", "depart_time": "13:40→17:10", "return_time": "依實際回程班次", "leave_days": 2, "leave_dates": ["2027-01-08", "2027-01-11"], "nights": 3, "price_twd": 9156, "original_roundtrip_twd": null, "baggage": "依航空公司票價規則（請於 Google Flights 確認）", "hotel_per_person_twd": 6300, "total_package_per_person_twd": 15456, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20KIX%20from%20TPE%20on%202027-01-08%20through%202027-01-11&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "短線週末請假|TPE-KIX|2027-01-08|2027-01-11|樂桃航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 9156, "drop_amount_twd": 0, "drop_pct": 0.0, "first_seen": "2026-12-11T17:21:55+00:00", "last_updated": "2026-12-11T17:21:55+00:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "KIX", "destination_city": "大阪", "country": "日本", "region": "jp_kr", "airline": "樂桃航空", "depart_date": "2027-02-11", "return_date": "2027-02-14", "depart_time": "18:50→22:20", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-02-12"], "nights": 3, "price_twd": 11140, "original_roundtrip_twd": null, "baggage": "依航空公司票價規則（請於 Google Flights 確認）", "hotel_per_person_twd": 6300, "total_package_per_person_twd": 17440, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20KIX%20from%20TPE%20on%202027-02-11%20through%202027-02-14&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "短線週末請假|TPE-KIX|2027-02-11|2027-02-14|樂桃航空", "status": "unchanged", "previous_price_twd": 11140, "lowest_price_twd": 11140, "drop_amount_twd": 0, "drop_pct": 0.0, "first_seen": "2026-12-11T17:21:55+00:00", "last_updated": "2026-12-11T17:21:55+00:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "KIX", "destination_city": "大阪", "country": "日本", "region": "jp_kr", "airline": "台灣虎航", "depart_date": "2027-02-11", "return_date": "2027-02-14", "depart_time": "14:40→17:55", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-02-12"], "nights": 3, "price_twd": 11429, "original_roundtrip_twd": null, "baggage": "依航空公司票價規則（請於 Google Flights 確認）", "hotel_per_person_twd": 6300, "total_package_per_person_twd": 17729, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20KIX%20from%20TPE%20on%202027-02-11%20through%202027-02-14&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "短線週末請假|TPE-KIX|2027-02-11|2027-02-14|台灣虎航", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 11429, "drop_amount_twd": 0, "drop_pct": 0.0, "first_seen": "2026-12-11T17:21:55+00:00", "last_updated": "2026-12-11T17:21:55+00:00"}, {"strategy": "短線週末請假", "strategy_label": "請 2 天小連假", "origin": "TPE", "destination": "KMJ", "destination_city": "熊本", "country": "日本", "region": "jp_kr", "airline": "星宇航空", "depart_date": "2027-01-08", "return_date": "2027-01-11", "depart_time": "07:30→10:35", "return_time": "依實際回程班次", "leave_days": 2, "leave_dates": ["2027-01-08", "2027-01-11"], "nights": 3, "price_twd": 9252, "original_roundtrip_twd": null, "baggage": "依航空公司票價規則（請於 Google Flights 確認）", "hotel_per_person_twd": 5400, "total_package_per_person_twd": 14652, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20KMJ%20from%20TPE%20on%202027-01-08%20through%202027-01-11&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "短線週末請假|TPE-KMJ|2027-01-08|2027-01-11|星宇航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 9252, "drop_amount_twd": 0, "drop_pct": 0.0, "first_seen": "2026-12-11T17:21:55+00:00", "last_updated": "2026-12-11T17:21:55+00:00"}, {"strategy": "短線週末請假", "strategy_label": "請 2 天小連假", "origin": "TPE", "destination": "KMJ", "destination_city": "熊本", "country": "日本", "region": "jp_kr", "airline": "中華航空", "depart_date": "2027-01-08", "return_date": "2027-01-11", "depart_time": "14:30→17:30", "return_time": "依實際回程班次", "leave_days": 2, "leave_dates": ["2027-01-08", "2027-01-11"], "nights": 3, "price_twd": 12389, "original_roundtrip_twd": null, "baggage": "依航空公司票價規則（請於 Google Flights 確認）", "hotel_per_person_twd": 5400, "total_package_per_person_twd": 17789, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20KMJ%20from%20TPE%20on%202027-01-08%20through%202027-01-11&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "短線週末請假|TPE-KMJ|2027-01-08|2027-01-11|中華航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 12389, "drop_amount_twd": 0, "drop_pct": 0.0, "first_seen": "2026-12-11T17:21:55+00:00", "last_updated": "2026-12-11T17:21:55+00:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "KMJ", "destination_city": "熊本", "country": "日本", "region": "jp_kr", "airline": "中華航空", "depart_date": "2027-02-11", "return_date": "2027-02-14", "depart_time": "15:40→18:20", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-02-12"], "nights": 3, "price_twd": 29910, "original_roundtrip_twd": null, "baggage": "依航空公司票價規則（請於 Google Flights 確認）", "hotel_per_person_twd": 5400, "total_package_per_person_twd": 35310, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20KMJ%20from%20TPE%20on%202027-02-11%20through%202027-02-14&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "短線週末請假|TPE-KMJ|2027-02-11|2027-02-14|中華航空", "status": "unchanged", "previous_price_twd": 19460, "lowest_price_twd": 19460, "drop_amount_twd": 0, "drop_pct": 0.0, "first_seen": "2026-12-11T17:21:55+00:00", "last_updated": "2026-12-11T17:21:55+00:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "KMJ", "destination_city": "熊本", "country": "日本", "region": "jp_kr", "airline": "星宇航空", "depart_date": "2027-02-11", "return_date": "2027-02-14", "depart_time": "07:30→10:35", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-02-12"], "nights": 3, "price_twd": 19876, "original_roundtrip_twd": null, "baggage": "依航空公司票價規則（請於 Google Flights 確認）", "hotel_per_person_twd": 5400, "total_package_per_person_twd": 25276, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20KMJ%20from%20TPE%20on%202027-02-11%20through%202027-02-14&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "短線週末請假|TPE-KMJ|2027-02-11|2027-02-14|星宇航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 19876, "drop_amount_twd": 0, "drop_pct": 0.0, "first_seen": "2026-12-11T17:21:55+00:00", "last_updated": "2026-12-11T17:21:55+00:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "KMJ", "destination_city": "熊本", "country": "日本", "region": "jp_kr", "airline": "大韓航空", "depart_date": "2027-02-11", "return_date": "2027-02-14", "depart_time": "19:25→18:20", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-02-12"], "nights": 3, "price_twd": 20066, "original_roundtrip_twd": null, "baggage": "依航空公司票價規則（請於 Google Flights 確認）", "hotel_per_person_twd": 5400, "total_package_per_person_twd": 25466, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20KMJ%20from%20TPE%20on%202027-02-11%20through%202027-02-14&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "短線週末請假|TPE-KMJ|2027-02-11|2027-02-14|大韓航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 20066, "drop_amount_twd": 0, "drop_pct": 0.0, "first_seen": "2026-12-11T17:21:55+00:00", "last_updated": "2026-12-11T17:21:55+00:00"}, {"strategy": "短線週末請假", "strategy_label": "請 2 天小連假", "origin": "TPE", "destination": "FUK", "destination_city": "福岡", "country": "日本", "region": "jp_kr", "airline": "亞洲航空", "depart_date": "2027-01-08", "return_date": "2027-01-11", "depart_time": "11:55→15:20", "return_time": "依實際回程班次", "leave_days": 2, "leave_dates": ["2027-01-08", "2027-01-11"], "nights": 3, "price_twd": 9487, "original_roundtrip_twd": null, "baggage": "依航空公司票價規則（請於 Google Flights 確認）", "hotel_per_person_twd": 5700, "total_package_per_person_twd": 15187, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20FUK%20from%20TPE%20on%202027-01-08%20through%202027-01-11&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "短線週末請假|TPE-FUK|2027-01-08|2027-01-11|亞洲航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 9487, "drop_amount_twd": 0, "drop_pct": 0.0, "first_seen": "2026-12-11T17:21:55+00:00", "last_updated": "2026-12-11T17:21:55+00:00"}, {"strategy": "短線週末請假", "strategy_label": "請 2 天小連假", "origin": "TPE", "destination": "FUK", "destination_city": "福岡", "country": "日本", "region": "jp_kr", "airline": "台灣虎航", "depart_date": "2027-01-08", "return_date": "2027-01-11", "depart_time": "06:45→10:00", "return_time": "依實際回程班次", "leave_days": 2, "leave_dates": ["2027-01-08", "2027-01-11"], "nights": 3, "price_twd": 9780, "original_roundtrip_twd": null, "baggage": "依航空公司票價規則（請於 Google Flights 確認）", "hotel_per_person_twd": 5700, "total_package_per_person_twd": 15480, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20FUK%20from%20TPE%20on%202027-01-08%20through%202027-01-11&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "短線週末請假|TPE-FUK|2027-01-08|2027-01-11|台灣虎航", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 9780, "drop_amount_twd": 0, "drop_pct": 0.0, "first_seen": "2026-12-11T17:21:55+00:00", "last_updated": "2026-12-11T17:21:55+00:00"}, {"strategy": "短線週末請假", "strategy_label": "請 2 天小連假", "origin": "TPE", "destination": "FUK", "destination_city": "福岡", "country": "日本", "region": "jp_kr", "airline": "長榮航空", "depart_date": "2027-01-08", "return_date": "2027-01-11", "depart_time": "16:25→19:55", "return_time": "依實際回程班次", "leave_days": 2, "leave_dates": ["2027-01-08", "2027-01-11"], "nights": 3, "price_twd": 13162, "original_roundtrip_twd": null, "baggage": "依航空公司票價規則（請於 Google Flights 確認）", "hotel_per_person_twd": 5700, "total_package_per_person_twd": 18862, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20FUK%20from%20TPE%20on%202027-01-08%20through%202027-01-11&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "短線週末請假|TPE-FUK|2027-01-08|2027-01-11|長榮航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 13162, "drop_amount_twd": 0, "drop_pct": 0.0, "first_seen": "2026-12-11T17:21:55+00:00", "last_updated": "2026-12-11T17:21:55+00:00"}, {"strategy": "短線週末請假", "strategy_label": "請 2 天小連假", "origin": "TPE", "destination": "FUK", "destination_city": "福岡", "country": "日本", "region": "jp_kr", "airline": "香港快運航空", "depart_date": "2027-01-08", "return_date": "2027-01-11", "depart_time": "21:15→17:00", "return_time": "依實際回程班次", "leave_days": 2, "leave_dates": ["2027-01-08", "2027-01-11"], "nights": 3, "price_twd": 13554, "original_roundtrip_twd": null, "baggage": "依航空公司票價規則（請於 Google Flights 確認）", "hotel_per_person_twd": 5700, "total_package_per_person_twd": 19254, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20FUK%20from%20TPE%20on%202027-01-08%20through%202027-01-11&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "短線週末請假|TPE-FUK|2027-01-08|2027-01-11|香港快運航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 13554, "drop_amount_twd": 0, "drop_pct": 0.0, "first_seen": "2026-12-11T17:21:55+00:00", "last_updated": "2026-12-11T17:21:55+00:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "FUK", "destination_city": "福岡", "country": "日本", "region": "jp_kr", "airline": "台灣虎航", "depart_date": "2027-02-11", "return_date": "2027-02-14", "depart_time": "12:40→15:55", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-02-12"], "nights": 3, "price_twd": 13180, "original_roundtrip_twd": null, "baggage": "依航空公司票價規則（請於 Google Flights 確認）", "hotel_per_person_twd": 5700, "total_package_per_person_twd": 18880, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20FUK%20from%20TPE%20on%202027-02-11%20through%202027-02-14&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "短線週末請假|TPE-FUK|2027-02-11|2027-02-14|台灣虎航", "status": "unchanged", "previous_price_twd": 12380, "lowest_price_twd": 12380, "drop_amount_twd": 0, "drop_pct": 0.0, "first_seen": "2026-12-11T17:21:55+00:00", "last_updated": "2026-12-11T17:21:55+00:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "FUK", "destination_city": "福岡", "country": "日本", "region": "jp_kr", "airline": "亞洲航空", "depart_date": "2027-02-11", "return_date": "2027-02-14", "depart_time": "12:00→15:20", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-02-12"], "nights": 3, "price_twd": 16890, "original_roundtrip_twd": null, "baggage": "依航空公司票價規則（請於 Google Flights 確認）", "hotel_per_person_twd": 5700, "total_package_per_person_twd": 22590, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20FUK%20from%20TPE%20on%202027-02-11%20through%202027-02-14&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "短線週末請假|TPE-FUK|2027-02-11|2027-02-14|亞洲航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 16890, "drop_amount_twd": 0, "drop_pct": 0.0, "first_seen": "2026-12-11T17:21:55+00:00", "last_updated": "2026-12-11T17:21:55+00:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "FUK", "destination_city": "福岡", "country": "日本", "region": "jp_kr", "airline": "真航空", "depart_date": "2027-02-11", "return_date": "2027-02-14", "depart_time": "02:40→16:05", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-02-12"], "nights": 3, "price_twd": 17233, "original_roundtrip_twd": null, "baggage": "依航空公司票價規則（請於 Google Flights 確認）", "hotel_per_person_twd": 5700, "total_package_per_person_twd": 22933, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20FUK%20from%20TPE%20on%202027-02-11%20through%202027-02-14&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "短線週末請假|TPE-FUK|2027-02-11|2027-02-14|真航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 17233, "drop_amount_twd": 0, "drop_pct": 0.0, "first_seen": "2026-12-11T17:21:55+00:00", "last_updated": "2026-12-11T17:21:55+00:00"}, {"strategy": "短線週末請假", "strategy_label": "請 2 天小連假", "origin": "TPE", "destination": "BKK", "destination_city": "曼谷", "country": "泰國", "region": "sea", "airline": "THAI", "depart_date": "2027-01-08", "return_date": "2027-01-11", "depart_time": "13:55→16:50", "return_time": "依實際回程班次", "leave_days": 2, "leave_dates": ["2027-01-08", "2027-01-11"], "nights": 3, "price_twd": 11754, "original_roundtrip_twd": null, "baggage": "依航空公司票價規則（請於 Google Flights 確認）", "hotel_per_person_twd": 4200, "total_package_per_person_twd": 15954, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20TPE%20on%202027-01-08%20through%202027-01-11&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 7500, "key": "短線週末請假|TPE-BKK|2027-01-08|2027-01-11|THAI", "status": "unchanged", "previous_price_twd": 9816, "lowest_price_twd": 9816, "drop_amount_twd": 0, "drop_pct": 0.0, "first_seen": "2026-12-11T17:21:55+00:00", "last_updated": "2026-12-11T17:21:55+00:00"}, {"strategy": "短線週末請假", "strategy_label": "請 2 天小連假", "origin": "TPE", "destination": "BKK", "destination_city": "曼谷", "country": "泰國", "region": "sea", "airline": "中華航空", "depart_date": "2027-01-08", "return_date": "2027-01-11", "depart_time": "22:30→01:35", "return_time": "依實際回程班次", "leave_days": 2, "leave_dates": ["2027-01-08", "2027-01-11"], "nights": 3, "price_twd": 10484, "original_roundtrip_twd": null, "baggage": "依航空公司票價規則（請於 Google Flights 確認）", "hotel_per_person_twd": 4200, "total_package_per_person_twd": 14684, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20TPE%20on%202027-01-08%20through%202027-01-11&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 7500, "key": "短線週末請假|TPE-BKK|2027-01-08|2027-01-11|中華航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 10484, "drop_amount_twd": 0, "drop_pct": 0.0, "first_seen": "2026-12-11T17:21:55+00:00", "last_updated": "2026-12-11T17:21:55+00:00"}, {"strategy": "短線週末請假", "strategy_label": "請 2 天小連假", "origin": "TPE", "destination": "BKK", "destination_city": "曼谷", "country": "泰國", "region": "sea", "airline": "中國南方航空", "depart_date": "2027-01-08", "return_date": "2027-01-11", "depart_time": "13:40→11:10", "return_time": "依實際回程班次", "leave_days": 2, "leave_dates": ["2027-01-08", "2027-01-11"], "nights": 3, "price_twd": 9494, "original_roundtrip_twd": null, "baggage": "依航空公司票價規則（請於 Google Flights 確認）", "hotel_per_person_twd": 4200, "total_package_per_person_twd": 13694, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20TPE%20on%202027-01-08%20through%202027-01-11&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 7500, "key": "短線週末請假|TPE-BKK|2027-01-08|2027-01-11|中國南方航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 9494, "drop_amount_twd": 0, "drop_pct": 0.0, "first_seen": "2026-12-11T17:21:55+00:00", "last_updated": "2026-12-11T17:21:55+00:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "BKK", "destination_city": "曼谷", "country": "泰國", "region": "sea", "airline": "THAI", "depart_date": "2027-02-11", "return_date": "2027-02-14", "depart_time": "13:55→16:50", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-02-12"], "nights": 3, "price_twd": 14685, "original_roundtrip_twd": null, "baggage": "依航空公司票價規則（請於 Google Flights 確認）", "hotel_per_person_twd": 4200, "total_package_per_person_twd": 18885, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20TPE%20on%202027-02-11%20through%202027-02-14&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 7500, "key": "短線週末請假|TPE-BKK|2027-02-11|2027-02-14|THAI", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 14685, "drop_amount_twd": 0, "drop_pct": 0.0, "first_seen": "2026-12-11T17:21:55+00:00", "last_updated": "2026-12-11T17:21:55+00:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "BKK", "destination_city": "曼谷", "country": "泰國", "region": "sea", "airline": "中華航空", "depart_date": "2027-02-11", "return_date": "2027-02-14", "depart_time": "07:00→09:50", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-02-12"], "nights": 3, "price_twd": 17352, "original_roundtrip_twd": null, "baggage": "依航空公司票價規則（請於 Google Flights 確認）", "hotel_per_person_twd": 4200, "total_package_per_person_twd": 21552, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20TPE%20on%202027-02-11%20through%202027-02-14&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 7500, "key": "短線週末請假|TPE-BKK|2027-02-11|2027-02-14|中華航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 17352, "drop_amount_twd": 0, "drop_pct": 0.0, "first_seen": "2026-12-11T17:21:55+00:00", "last_updated": "2026-12-11T17:21:55+00:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "BKK", "destination_city": "曼谷", "country": "泰國", "region": "sea", "airline": "酷航", "depart_date": "2027-02-11", "return_date": "2027-02-14", "depart_time": "01:50→21:15", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-02-12"], "nights": 3, "price_twd": 13606, "original_roundtrip_twd": null, "baggage": "依航空公司票價規則（請於 Google Flights 確認）", "hotel_per_person_twd": 4200, "total_package_per_person_twd": 17806, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20TPE%20on%202027-02-11%20through%202027-02-14&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 7500, "key": "短線週末請假|TPE-BKK|2027-02-11|2027-02-14|酷航", "status": "unchanged", "previous_price_twd": 13606, "lowest_price_twd": 13606, "drop_amount_twd": 0, "drop_pct": 0.0, "first_seen": "2026-12-11T17:21:55+00:00", "last_updated": "2026-12-11T17:21:55+00:00"}, {"strategy": "短線週末請假", "strategy_label": "請 2 天小連假", "origin": "TPE", "destination": "CNX", "destination_city": "清邁", "country": "泰國", "region": "sea", "airline": "泰國獅航", "depart_date": "2027-01-08", "return_date": "2027-01-11", "depart_time": "21:20→18:00", "return_time": "依實際回程班次", "leave_days": 2, "leave_dates": ["2027-01-08", "2027-01-11"], "nights": 3, "price_twd": 10822, "original_roundtrip_twd": null, "baggage": "依航空公司票價規則（請於 Google Flights 確認）", "hotel_per_person_twd": 3600, "total_package_per_person_twd": 14422, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20CNX%20from%20TPE%20on%202027-01-08%20through%202027-01-11&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 7500, "key": "短線週末請假|TPE-CNX|2027-01-08|2027-01-11|泰國獅航", "status": "unchanged", "previous_price_twd": 10725, "lowest_price_twd": 10725, "drop_amount_twd": 0, "drop_pct": 0.0, "first_seen": "2026-12-11T17:21:55+00:00", "last_updated": "2026-12-11T17:21:55+00:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "CNX", "destination_city": "清邁", "country": "泰國", "region": "sea", "airline": "泰國亞洲航空", "depart_date": "2027-02-11", "return_date": "2027-02-14", "depart_time": "18:55→22:00", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-02-12"], "nights": 3, "price_twd": 17960, "original_roundtrip_twd": null, "baggage": "依航空公司票價規則（請於 Google Flights 確認）", "hotel_per_person_twd": 3600, "total_package_per_person_twd": 21560, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20CNX%20from%20TPE%20on%202027-02-11%20through%202027-02-14&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 7500, "key": "短線週末請假|TPE-CNX|2027-02-11|2027-02-14|泰國亞洲航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 17960, "drop_amount_twd": 0, "drop_pct": 0.0, "first_seen": "2026-12-11T17:21:55+00:00", "last_updated": "2026-12-11T17:21:55+00:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "CNX", "destination_city": "清邁", "country": "泰國", "region": "sea", "airline": "長榮航空", "depart_date": "2027-02-11", "return_date": "2027-02-14", "depart_time": "07:30→10:35", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-02-12"], "nights": 3, "price_twd": 20288, "original_roundtrip_twd": null, "baggage": "依航空公司票價規則（請於 Google Flights 確認）", "hotel_per_person_twd": 3600, "total_package_per_person_twd": 23888, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20CNX%20from%20TPE%20on%202027-02-11%20through%202027-02-14&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 7500, "key": "短線週末請假|TPE-CNX|2027-02-11|2027-02-14|長榮航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 20288, "drop_amount_twd": 0, "drop_pct": 0.0, "first_seen": "2026-12-11T17:21:55+00:00", "last_updated": "2026-12-11T17:21:55+00:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "CNX", "destination_city": "清邁", "country": "泰國", "region": "sea", "airline": "酷航", "depart_date": "2027-02-11", "return_date": "2027-02-14", "depart_time": "23:20→15:40", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-02-12"], "nights": 3, "price_twd": 12002, "original_roundtrip_twd": null, "baggage": "依航空公司票價規則（請於 Google Flights 確認）", "hotel_per_person_twd": 3600, "total_package_per_person_twd": 15602, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20CNX%20from%20TPE%20on%202027-02-11%20through%202027-02-14&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 7500, "key": "短線週末請假|TPE-CNX|2027-02-11|2027-02-14|酷航", "status": "unchanged", "previous_price_twd": 12002, "lowest_price_twd": 12002, "drop_amount_twd": 0, "drop_pct": 0.0, "first_seen": "2026-12-11T17:21:55+00:00", "last_updated": "2026-12-11T17:21:55+00:00"}, {"strategy": "連假反向外站", "strategy_label": "清明／兒童節 外站反向 (KIX→TPE→KIX)", "origin": "TPE", "destination": "KIX", "destination_city": "大阪", "country": "日本", "region": "jp_kr", "airline": "捷星日本航空", "depart_date": "2027-04-02", "return_date": "2027-04-07", "depart_time": "23:35→01:30 (直飛)", "return_time": "依實際回程班次", "leave_days": 2, "leave_dates": ["2027-04-02", "2027-04-07"], "nights": 5, "price_twd": 9607, "original_roundtrip_twd": null, "baggage": "直飛｜廉航裸票（來回托運預估 +NT$1,800）", "hotel_per_person_twd": 10500, "total_package_per_person_twd": 20107, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20TPE%20from%20KIX%20on%202027-04-02%20through%202027-04-07&curr=TWD&hl=zh-TW", "is_reverse": true, "is_split": false, "within_budget": false, "budget_twd": 6500, "key": "連假反向外站|TPE-KIX|2027-04-02|2027-04-07|捷星日本航空", "status": "price_drop", "previous_price_twd": 9628, "lowest_price_twd": 9607, "drop_amount_twd": 21, "drop_pct": 0.2, "price_series": [{"t": "2026-12-11", "p": 9628}, {"t": "2026-12-20", "p": 9607}], "first_seen": "2026-12-11T17:45:22+00:00", "last_updated": "2026-12-20T12:05:12+08:00"}, {"strategy": "連假反向外站", "strategy_label": "清明／兒童節 外站反向 (KIX→TPE→KIX)", "origin": "TPE", "destination": "KIX", "destination_city": "大阪", "country": "日本", "region": "jp_kr", "airline": "台灣虎航", "depart_date": "2027-04-02", "return_date": "2027-04-07", "depart_time": "21:05→23:00 (直飛)", "return_time": "依實際回程班次", "leave_days": 2, "leave_dates": ["2027-04-02", "2027-04-07"], "nights": 5, "price_twd": 11324, "original_roundtrip_twd": null, "baggage": "直飛｜廉航裸票（來回托運預估 +NT$1,800）", "hotel_per_person_twd": 10500, "total_package_per_person_twd": 21824, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20TPE%20from%20KIX%20on%202027-04-02%20through%202027-04-07&curr=TWD&hl=zh-TW", "is_reverse": true, "is_split": false, "within_budget": false, "budget_twd": 6500, "key": "連假反向外站|TPE-KIX|2027-04-02|2027-04-07|台灣虎航", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 11324, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-11", "p": 11324}], "first_seen": "2026-12-11T17:45:22+00:00", "last_updated": "2026-12-11T17:45:22+00:00"}, {"strategy": "單程拆買省15%+", "strategy_label": "清明／兒童節 單程拆買省 4%", "origin": "TPE", "destination": "KIX", "destination_city": "大阪", "country": "日本", "region": "jp_kr", "airline": "台灣虎航＋泰越捷航空", "depart_date": "2027-04-03", "return_date": "2027-04-06", "depart_time": "15:15→19:00 (直飛)", "return_time": "12:25→14:25 (直飛)", "leave_days": 0, "leave_dates": [], "nights": 3, "price_twd": 23973, "original_roundtrip_twd": 25006, "baggage": "拆買兩張單程票｜依各航司規則", "hotel_per_person_twd": 6300, "total_package_per_person_twd": 30273, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20KIX%20from%20TPE%20on%202027-04-03%20through%202027-04-06&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": true, "within_budget": false, "budget_twd": 8500, "key": "單程拆買省15%+|TPE-KIX|2027-04-03|2027-04-06|台灣虎航＋泰越捷航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 23973, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-11", "p": 23973}], "first_seen": "2026-12-11T17:45:22+00:00", "last_updated": "2026-12-11T17:45:22+00:00"}, {"strategy": "連假反向外站", "strategy_label": "清明／兒童節 外站反向 (BKK→TPE→BKK)", "origin": "TPE", "destination": "BKK", "destination_city": "曼谷", "country": "泰國", "region": "sea", "airline": "星宇航空", "depart_date": "2027-04-02", "return_date": "2027-04-07", "depart_time": "17:50→22:40 (直飛)", "return_time": "依實際回程班次", "leave_days": 2, "leave_dates": ["2027-04-02", "2027-04-07"], "nights": 5, "price_twd": 9023, "original_roundtrip_twd": null, "baggage": "直飛｜傳統航空（通常含 23kg 托運）", "hotel_per_person_twd": 7000, "total_package_per_person_twd": 16023, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20TPE%20from%20BKK%20on%202027-04-02%20through%202027-04-07&curr=TWD&hl=zh-TW", "is_reverse": true, "is_split": false, "within_budget": false, "budget_twd": 5500, "key": "連假反向外站|TPE-BKK|2027-04-02|2027-04-07|星宇航空", "status": "price_drop", "previous_price_twd": 9072, "lowest_price_twd": 9023, "drop_amount_twd": 49, "drop_pct": 0.5, "price_series": [{"t": "2026-12-11", "p": 9072}, {"t": "2026-12-20", "p": 9023}], "first_seen": "2026-12-11T17:45:22+00:00", "last_updated": "2026-12-20T12:05:12+08:00"}, {"strategy": "連假反向外站", "strategy_label": "清明／兒童節 外站反向 (BKK→TPE→BKK)", "origin": "TPE", "destination": "BKK", "destination_city": "曼谷", "country": "泰國", "region": "sea", "airline": "中華航空", "depart_date": "2027-04-02", "return_date": "2027-04-07", "depart_time": "13:20→18:00 (直飛)", "return_time": "依實際回程班次", "leave_days": 2, "leave_dates": ["2027-04-02", "2027-04-07"], "nights": 5, "price_twd": 9778, "original_roundtrip_twd": null, "baggage": "直飛｜傳統航空（通常含 23kg 托運）", "hotel_per_person_twd": 7000, "total_package_per_person_twd": 16778, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20TPE%20from%20BKK%20on%202027-04-02%20through%202027-04-07&curr=TWD&hl=zh-TW", "is_reverse": true, "is_split": false, "within_budget": false, "budget_twd": 5500, "key": "連假反向外站|TPE-BKK|2027-04-02|2027-04-07|中華航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 9778, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-11", "p": 9778}], "first_seen": "2026-12-11T17:45:22+00:00", "last_updated": "2026-12-11T17:45:22+00:00"}, {"strategy": "單程拆買省15%+", "strategy_label": "清明／兒童節 單程拆買省 7%", "origin": "TPE", "destination": "BKK", "destination_city": "曼谷", "country": "泰國", "region": "sea", "airline": "泰越捷航空＋泰越捷航空", "depart_date": "2027-04-03", "return_date": "2027-04-06", "depart_time": "15:25→18:15 (直飛)", "return_time": "09:10→13:55 (直飛)", "leave_days": 0, "leave_dates": [], "nights": 3, "price_twd": 12185, "original_roundtrip_twd": 13065, "baggage": "拆買兩張單程票｜依各航司規則", "hotel_per_person_twd": 4200, "total_package_per_person_twd": 16385, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20TPE%20on%202027-04-03%20through%202027-04-06&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": true, "within_budget": false, "budget_twd": 7500, "key": "單程拆買省15%+|TPE-BKK|2027-04-03|2027-04-06|泰越捷航空＋泰越捷航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 12185, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-11", "p": 12185}], "first_seen": "2026-12-11T17:45:22+00:00", "last_updated": "2026-12-11T17:45:22+00:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "HND", "destination_city": "東京羽田", "country": "日本", "region": "jp_kr", "airline": "樂桃航空", "depart_date": "2027-01-14", "return_date": "2027-01-17", "depart_time": "20:55→00:50 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-01-15"], "nights": 3, "price_twd": 12220, "original_roundtrip_twd": null, "is_lcc": true, "baggage_fee_twd": 1800, "baggage": "直飛｜廉航裸票（來回托運預估 +NT$1,800）", "price_level": "typical", "typical_price_range": [8800, 15000], "hotel_per_person_twd": 6900, "total_package_per_person_twd": 19120, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20HND%20from%20TPE%20on%202027-01-14%20through%202027-01-17&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "短線週末請假|TPE-HND|2027-01-14|2027-01-17|樂桃航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 12220, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-13", "p": 12220}], "first_seen": "2026-12-13T13:34:16+08:00", "last_updated": "2026-12-13T13:34:16+08:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "HND", "destination_city": "東京羽田", "country": "日本", "region": "jp_kr", "airline": "台灣虎航", "depart_date": "2027-01-14", "return_date": "2027-01-17", "depart_time": "00:10→04:00 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-01-15"], "nights": 3, "price_twd": 14681, "original_roundtrip_twd": null, "is_lcc": true, "baggage_fee_twd": 1800, "baggage": "直飛｜廉航裸票（來回托運預估 +NT$1,800）", "price_level": "typical", "typical_price_range": [8800, 15000], "hotel_per_person_twd": 6900, "total_package_per_person_twd": 21581, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20HND%20from%20TPE%20on%202027-01-14%20through%202027-01-17&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "短線週末請假|TPE-HND|2027-01-14|2027-01-17|台灣虎航", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 14681, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-13", "p": 14681}], "first_seen": "2026-12-13T13:34:16+08:00", "last_updated": "2026-12-13T13:34:16+08:00"}, {"strategy": "國定連假延伸", "strategy_label": "228 和平紀念日連假請 1 天", "origin": "TPE", "destination": "HND", "destination_city": "東京羽田", "country": "日本", "region": "jp_kr", "airline": "台灣虎航", "depart_date": "2027-02-26", "return_date": "2027-03-01", "depart_time": "00:10→04:00 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-02-26"], "nights": 3, "price_twd": 14113, "original_roundtrip_twd": null, "is_lcc": true, "baggage_fee_twd": 1800, "baggage": "直飛｜廉航裸票（來回托運預估 +NT$1,800）", "price_level": "typical", "typical_price_range": [9700, 21000], "hotel_per_person_twd": 6900, "total_package_per_person_twd": 21013, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20HND%20from%20TPE%20on%202027-02-26%20through%202027-03-01&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "國定連假延伸|TPE-HND|2027-02-26|2027-03-01|台灣虎航", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 14113, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-13", "p": 14113}], "first_seen": "2026-12-13T13:34:16+08:00", "last_updated": "2026-12-13T13:34:16+08:00"}, {"strategy": "國定連假延伸", "strategy_label": "228 和平紀念日連假請 1 天", "origin": "TPE", "destination": "HND", "destination_city": "東京羽田", "country": "日本", "region": "jp_kr", "airline": "樂桃航空", "depart_date": "2027-02-26", "return_date": "2027-03-01", "depart_time": "20:55→00:50 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-02-26"], "nights": 3, "price_twd": 15140, "original_roundtrip_twd": null, "is_lcc": true, "baggage_fee_twd": 1800, "baggage": "直飛｜廉航裸票（來回托運預估 +NT$1,800）", "price_level": "typical", "typical_price_range": [9700, 21000], "hotel_per_person_twd": 6900, "total_package_per_person_twd": 22040, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20HND%20from%20TPE%20on%202027-02-26%20through%202027-03-01&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "國定連假延伸|TPE-HND|2027-02-26|2027-03-01|樂桃航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 15140, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-13", "p": 15140}], "first_seen": "2026-12-13T13:34:16+08:00", "last_updated": "2026-12-13T13:34:16+08:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "NGO", "destination_city": "名古屋", "country": "日本", "region": "jp_kr", "airline": "樂桃航空", "depart_date": "2027-01-14", "return_date": "2027-01-17", "depart_time": "02:55→06:25 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-01-15"], "nights": 3, "price_twd": 15390, "original_roundtrip_twd": null, "is_lcc": true, "baggage_fee_twd": 1800, "baggage": "直飛｜廉航裸票（來回托運預估 +NT$1,800）", "price_level": "typical", "typical_price_range": [8500, 15500], "hotel_per_person_twd": 5700, "total_package_per_person_twd": 21090, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20NGO%20from%20TPE%20on%202027-01-14%20through%202027-01-17&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "短線週末請假|TPE-NGO|2027-01-14|2027-01-17|樂桃航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 15390, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-13", "p": 15390}], "first_seen": "2026-12-13T13:34:16+08:00", "last_updated": "2026-12-13T13:34:16+08:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "NGO", "destination_city": "名古屋", "country": "日本", "region": "jp_kr", "airline": "中華航空", "depart_date": "2027-01-14", "return_date": "2027-01-17", "depart_time": "17:15→20:50 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-01-15"], "nights": 3, "price_twd": 22469, "original_roundtrip_twd": null, "is_lcc": false, "baggage_fee_twd": 0, "baggage": "直飛｜傳統航空（通常含 23kg 托運）", "price_level": "typical", "typical_price_range": [8500, 15500], "hotel_per_person_twd": 5700, "total_package_per_person_twd": 28169, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20NGO%20from%20TPE%20on%202027-01-14%20through%202027-01-17&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "短線週末請假|TPE-NGO|2027-01-14|2027-01-17|中華航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 22469, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-13", "p": 22469}], "first_seen": "2026-12-13T13:34:16+08:00", "last_updated": "2026-12-13T13:34:16+08:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "OKA", "destination_city": "沖繩", "country": "日本", "region": "jp_kr", "airline": "樂桃航空", "depart_date": "2027-01-14", "return_date": "2027-01-17", "depart_time": "18:20→20:50 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-01-15"], "nights": 3, "price_twd": 5590, "original_roundtrip_twd": null, "is_lcc": true, "baggage_fee_twd": 1800, "baggage": "直飛｜廉航裸票（來回托運預估 +NT$1,800）", "price_level": "low", "typical_price_range": [5600, 9100], "hotel_per_person_twd": 5400, "total_package_per_person_twd": 10990, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20OKA%20from%20TPE%20on%202027-01-14%20through%202027-01-17&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": true, "budget_twd": 8500, "key": "短線週末請假|TPE-OKA|2027-01-14|2027-01-17|樂桃航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 5590, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-13", "p": 5590}], "first_seen": "2026-12-13T13:34:16+08:00", "last_updated": "2026-12-13T13:34:16+08:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "OKA", "destination_city": "沖繩", "country": "日本", "region": "jp_kr", "airline": "台灣虎航", "depart_date": "2027-01-14", "return_date": "2027-01-17", "depart_time": "18:20→20:40 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-01-15"], "nights": 3, "price_twd": 5914, "original_roundtrip_twd": null, "is_lcc": true, "baggage_fee_twd": 1800, "baggage": "直飛｜廉航裸票（來回托運預估 +NT$1,800）", "price_level": "low", "typical_price_range": [5600, 9100], "hotel_per_person_twd": 5400, "total_package_per_person_twd": 11314, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20OKA%20from%20TPE%20on%202027-01-14%20through%202027-01-17&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": true, "budget_twd": 8500, "key": "短線週末請假|TPE-OKA|2027-01-14|2027-01-17|台灣虎航", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 5914, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-13", "p": 5914}], "first_seen": "2026-12-13T13:34:16+08:00", "last_updated": "2026-12-13T13:34:16+08:00"}, {"strategy": "國定連假延伸", "strategy_label": "228 和平紀念日連假請 1 天", "origin": "TPE", "destination": "SDJ", "destination_city": "仙台", "country": "日本", "region": "jp_kr", "airline": "星宇航空", "depart_date": "2027-02-26", "return_date": "2027-03-01", "depart_time": "11:50→16:00 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-02-26"], "nights": 3, "price_twd": 27432, "original_roundtrip_twd": null, "is_lcc": false, "baggage_fee_twd": 0, "baggage": "直飛｜傳統航空（通常含 23kg 托運）", "price_level": "typical", "typical_price_range": [13500, 27000], "hotel_per_person_twd": 5700, "total_package_per_person_twd": 33132, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20SDJ%20from%20TPE%20on%202027-02-26%20through%202027-03-01&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "國定連假延伸|TPE-SDJ|2027-02-26|2027-03-01|星宇航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 27432, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-13", "p": 27432}], "first_seen": "2026-12-13T13:34:16+08:00", "last_updated": "2026-12-13T13:34:16+08:00"}, {"strategy": "國定連假延伸", "strategy_label": "228 和平紀念日連假請 1 天", "origin": "TPE", "destination": "SDJ", "destination_city": "仙台", "country": "日本", "region": "jp_kr", "airline": "長榮航空", "depart_date": "2027-02-26", "return_date": "2027-03-01", "depart_time": "10:15→14:25 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-02-26"], "nights": 3, "price_twd": 29594, "original_roundtrip_twd": null, "is_lcc": false, "baggage_fee_twd": 0, "baggage": "直飛｜傳統航空（通常含 23kg 托運）", "price_level": "typical", "typical_price_range": [13500, 27000], "hotel_per_person_twd": 5700, "total_package_per_person_twd": 35294, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20SDJ%20from%20TPE%20on%202027-02-26%20through%202027-03-01&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "國定連假延伸|TPE-SDJ|2027-02-26|2027-03-01|長榮航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 29594, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-13", "p": 29594}], "first_seen": "2026-12-13T13:34:16+08:00", "last_updated": "2026-12-13T13:34:16+08:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "ICN", "destination_city": "首爾", "country": "韓國", "region": "jp_kr", "airline": "台灣虎航", "depart_date": "2027-01-14", "return_date": "2027-01-17", "depart_time": "20:00→23:30 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-01-15"], "nights": 3, "price_twd": 12534, "original_roundtrip_twd": null, "is_lcc": true, "baggage_fee_twd": 1800, "baggage": "直飛｜廉航裸票（來回托運預估 +NT$1,800）", "price_level": "typical", "typical_price_range": [8600, 11500], "hotel_per_person_twd": 5700, "total_package_per_person_twd": 18234, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20ICN%20from%20TPE%20on%202027-01-14%20through%202027-01-17&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "短線週末請假|TPE-ICN|2027-01-14|2027-01-17|台灣虎航", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 12534, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-13", "p": 12534}], "first_seen": "2026-12-13T13:34:16+08:00", "last_updated": "2026-12-13T13:34:16+08:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "ICN", "destination_city": "首爾", "country": "韓國", "region": "jp_kr", "airline": "酷航", "depart_date": "2027-01-14", "return_date": "2027-01-17", "depart_time": "18:10→21:40 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-01-15"], "nights": 3, "price_twd": 12566, "original_roundtrip_twd": null, "is_lcc": true, "baggage_fee_twd": 1800, "baggage": "直飛｜廉航裸票（來回托運預估 +NT$1,800）", "price_level": "typical", "typical_price_range": [8600, 11500], "hotel_per_person_twd": 5700, "total_package_per_person_twd": 18266, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20ICN%20from%20TPE%20on%202027-01-14%20through%202027-01-17&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "短線週末請假|TPE-ICN|2027-01-14|2027-01-17|酷航", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 12566, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-13", "p": 12566}], "first_seen": "2026-12-13T13:34:16+08:00", "last_updated": "2026-12-13T13:34:16+08:00"}, {"strategy": "國定連假延伸", "strategy_label": "228 和平紀念日連假請 1 天", "origin": "TPE", "destination": "CTS", "destination_city": "札幌", "country": "日本", "region": "jp_kr", "airline": "酷航", "depart_date": "2027-02-26", "return_date": "2027-03-01", "depart_time": "12:15→17:00 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-02-26"], "nights": 3, "price_twd": 17228, "original_roundtrip_twd": null, "is_lcc": true, "baggage_fee_twd": 1800, "baggage": "直飛｜廉航裸票（來回托運預估 +NT$1,800）", "price_level": "typical", "typical_price_range": [15500, 22500], "hotel_per_person_twd": 6300, "total_package_per_person_twd": 23528, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20CTS%20from%20TPE%20on%202027-02-26%20through%202027-03-01&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "國定連假延伸|TPE-CTS|2027-02-26|2027-03-01|酷航", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 17228, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-13", "p": 17228}], "first_seen": "2026-12-13T13:34:16+08:00", "last_updated": "2026-12-13T13:34:16+08:00"}, {"strategy": "國定連假延伸", "strategy_label": "228 和平紀念日連假請 1 天", "origin": "TPE", "destination": "CTS", "destination_city": "札幌", "country": "日本", "region": "jp_kr", "airline": "台灣虎航", "depart_date": "2027-02-26", "return_date": "2027-03-01", "depart_time": "06:20→10:55 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-02-26"], "nights": 3, "price_twd": 20160, "original_roundtrip_twd": null, "is_lcc": true, "baggage_fee_twd": 1800, "baggage": "直飛｜廉航裸票（來回托運預估 +NT$1,800）", "price_level": "typical", "typical_price_range": [15500, 22500], "hotel_per_person_twd": 6300, "total_package_per_person_twd": 26460, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20CTS%20from%20TPE%20on%202027-02-26%20through%202027-03-01&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "國定連假延伸|TPE-CTS|2027-02-26|2027-03-01|台灣虎航", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 20160, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-13", "p": 20160}], "first_seen": "2026-12-13T13:34:16+08:00", "last_updated": "2026-12-13T13:34:16+08:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "PUS", "destination_city": "釜山", "country": "韓國", "region": "jp_kr", "airline": "真航空", "depart_date": "2027-01-14", "return_date": "2027-01-17", "depart_time": "02:40→06:10 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-01-15"], "nights": 3, "price_twd": 7476, "original_roundtrip_twd": null, "is_lcc": true, "baggage_fee_twd": 1800, "baggage": "直飛｜廉航裸票（來回托運預估 +NT$1,800）", "price_level": "typical", "typical_price_range": [7200, 11500], "hotel_per_person_twd": 4800, "total_package_per_person_twd": 12276, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20PUS%20from%20TPE%20on%202027-01-14%20through%202027-01-17&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": true, "budget_twd": 8500, "key": "短線週末請假|TPE-PUS|2027-01-14|2027-01-17|真航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 7476, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-13", "p": 7476}], "first_seen": "2026-12-13T13:34:16+08:00", "last_updated": "2026-12-13T13:34:16+08:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "PUS", "destination_city": "釜山", "country": "韓國", "region": "jp_kr", "airline": "濟州航空", "depart_date": "2027-01-14", "return_date": "2027-01-17", "depart_time": "02:50→06:10 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-01-15"], "nights": 3, "price_twd": 7654, "original_roundtrip_twd": null, "is_lcc": true, "baggage_fee_twd": 1800, "baggage": "直飛｜廉航裸票（來回托運預估 +NT$1,800）", "price_level": "typical", "typical_price_range": [7200, 11500], "hotel_per_person_twd": 4800, "total_package_per_person_twd": 12454, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20PUS%20from%20TPE%20on%202027-01-14%20through%202027-01-17&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": true, "budget_twd": 8500, "key": "短線週末請假|TPE-PUS|2027-01-14|2027-01-17|濟州航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 7654, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-13", "p": 7654}], "first_seen": "2026-12-13T13:34:16+08:00", "last_updated": "2026-12-13T13:34:16+08:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "DAD", "destination_city": "峴港", "country": "越南", "region": "sea", "airline": "長榮航空", "depart_date": "2027-01-14", "return_date": "2027-01-17", "depart_time": "09:45→11:40 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-01-15"], "nights": 3, "price_twd": 21325, "original_roundtrip_twd": null, "is_lcc": false, "baggage_fee_twd": 0, "baggage": "直飛｜傳統航空（通常含 23kg 托運）", "price_level": null, "typical_price_range": null, "hotel_per_person_twd": 3600, "total_package_per_person_twd": 24925, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20DAD%20from%20TPE%20on%202027-01-14%20through%202027-01-17&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 7500, "key": "短線週末請假|TPE-DAD|2027-01-14|2027-01-17|長榮航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 21325, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-13", "p": 21325}], "first_seen": "2026-12-13T13:34:16+08:00", "last_updated": "2026-12-13T13:34:16+08:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "DAD", "destination_city": "峴港", "country": "越南", "region": "sea", "airline": "星宇航空", "depart_date": "2027-01-14", "return_date": "2027-01-17", "depart_time": "15:20→17:15 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-01-15"], "nights": 3, "price_twd": 24970, "original_roundtrip_twd": null, "is_lcc": false, "baggage_fee_twd": 0, "baggage": "直飛｜傳統航空（通常含 23kg 托運）", "price_level": null, "typical_price_range": null, "hotel_per_person_twd": 3600, "total_package_per_person_twd": 28570, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20DAD%20from%20TPE%20on%202027-01-14%20through%202027-01-17&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 7500, "key": "短線週末請假|TPE-DAD|2027-01-14|2027-01-17|星宇航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 24970, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-13", "p": 24970}], "first_seen": "2026-12-13T13:34:16+08:00", "last_updated": "2026-12-13T13:34:16+08:00"}, {"strategy": "國定連假延伸", "strategy_label": "228 和平紀念日連假請 1 天", "origin": "TPE", "destination": "PUS", "destination_city": "釜山", "country": "韓國", "region": "jp_kr", "airline": "台灣虎航", "depart_date": "2027-02-26", "return_date": "2027-03-01", "depart_time": "16:50→20:00 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-02-26"], "nights": 3, "price_twd": 9335, "original_roundtrip_twd": null, "is_lcc": true, "baggage_fee_twd": 1800, "baggage": "直飛｜廉航裸票（來回托運預估 +NT$1,800）", "price_level": "typical", "typical_price_range": [8100, 14500], "hotel_per_person_twd": 4800, "total_package_per_person_twd": 14135, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20PUS%20from%20TPE%20on%202027-02-26%20through%202027-03-01&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "國定連假延伸|TPE-PUS|2027-02-26|2027-03-01|台灣虎航", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 9335, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-13", "p": 9335}], "first_seen": "2026-12-13T13:34:16+08:00", "last_updated": "2026-12-13T13:34:16+08:00"}, {"strategy": "國定連假延伸", "strategy_label": "228 和平紀念日連假請 1 天", "origin": "TPE", "destination": "PUS", "destination_city": "釜山", "country": "韓國", "region": "jp_kr", "airline": "釜山航空", "depart_date": "2027-02-26", "return_date": "2027-03-01", "depart_time": "17:40→21:00 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-02-26"], "nights": 3, "price_twd": 12022, "original_roundtrip_twd": null, "is_lcc": true, "baggage_fee_twd": 1800, "baggage": "直飛｜廉航裸票（來回托運預估 +NT$1,800）", "price_level": "typical", "typical_price_range": [8100, 14500], "hotel_per_person_twd": 4800, "total_package_per_person_twd": 16822, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20PUS%20from%20TPE%20on%202027-02-26%20through%202027-03-01&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "國定連假延伸|TPE-PUS|2027-02-26|2027-03-01|釜山航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 12022, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-13", "p": 12022}], "first_seen": "2026-12-13T13:34:16+08:00", "last_updated": "2026-12-13T13:34:16+08:00"}, {"strategy": "國定連假延伸", "strategy_label": "228 和平紀念日連假請 1 天", "origin": "TPE", "destination": "ICN", "destination_city": "首爾", "country": "韓國", "region": "jp_kr", "airline": "酷航", "depart_date": "2027-02-26", "return_date": "2027-03-01", "depart_time": "18:10→21:40 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-02-26"], "nights": 3, "price_twd": 8222, "original_roundtrip_twd": null, "is_lcc": true, "baggage_fee_twd": 1800, "baggage": "直飛｜廉航裸票（來回托運預估 +NT$1,800）", "price_level": "typical", "typical_price_range": [8200, 13000], "hotel_per_person_twd": 5700, "total_package_per_person_twd": 13922, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20ICN%20from%20TPE%20on%202027-02-26%20through%202027-03-01&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": true, "budget_twd": 8500, "key": "國定連假延伸|TPE-ICN|2027-02-26|2027-03-01|酷航", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 8222, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-13", "p": 8222}], "first_seen": "2026-12-13T13:34:16+08:00", "last_updated": "2026-12-13T13:34:16+08:00"}, {"strategy": "國定連假延伸", "strategy_label": "228 和平紀念日連假請 1 天", "origin": "TPE", "destination": "ICN", "destination_city": "首爾", "country": "韓國", "region": "jp_kr", "airline": "台灣虎航", "depart_date": "2027-02-26", "return_date": "2027-03-01", "depart_time": "20:00→23:30 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-02-26"], "nights": 3, "price_twd": 10934, "original_roundtrip_twd": null, "is_lcc": true, "baggage_fee_twd": 1800, "baggage": "直飛｜廉航裸票（來回托運預估 +NT$1,800）", "price_level": "typical", "typical_price_range": [8200, 13000], "hotel_per_person_twd": 5700, "total_package_per_person_twd": 16634, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20ICN%20from%20TPE%20on%202027-02-26%20through%202027-03-01&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "國定連假延伸|TPE-ICN|2027-02-26|2027-03-01|台灣虎航", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 10934, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-13", "p": 10934}], "first_seen": "2026-12-13T13:34:16+08:00", "last_updated": "2026-12-13T13:34:16+08:00"}, {"strategy": "國定連假延伸", "strategy_label": "228 和平紀念日連假請 1 天", "origin": "TPE", "destination": "HAN", "destination_city": "河內", "country": "越南", "region": "sea", "airline": "Vietravel Airlines", "depart_date": "2027-02-26", "return_date": "2027-03-01", "depart_time": "14:50→16:50 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-02-26"], "nights": 3, "price_twd": 7874, "original_roundtrip_twd": null, "is_lcc": false, "baggage_fee_twd": 0, "baggage": "直飛｜傳統航空（通常含 23kg 托運）", "price_level": "typical", "typical_price_range": [7000, 14000], "hotel_per_person_twd": 3600, "total_package_per_person_twd": 11474, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20HAN%20from%20TPE%20on%202027-02-26%20through%202027-03-01&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 7500, "key": "國定連假延伸|TPE-HAN|2027-02-26|2027-03-01|Vietravel Airlines", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 7874, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-13", "p": 7874}], "first_seen": "2026-12-13T13:34:16+08:00", "last_updated": "2026-12-13T13:34:16+08:00"}, {"strategy": "國定連假延伸", "strategy_label": "228 和平紀念日連假請 1 天", "origin": "TPE", "destination": "HAN", "destination_city": "河內", "country": "越南", "region": "sea", "airline": "越捷航空", "depart_date": "2027-02-26", "return_date": "2027-03-01", "depart_time": "12:10→14:10 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-02-26"], "nights": 3, "price_twd": 11773, "original_roundtrip_twd": null, "is_lcc": true, "baggage_fee_twd": 1800, "baggage": "直飛｜廉航裸票（來回托運預估 +NT$1,800）", "price_level": "typical", "typical_price_range": [7000, 14000], "hotel_per_person_twd": 3600, "total_package_per_person_twd": 15373, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20HAN%20from%20TPE%20on%202027-02-26%20through%202027-03-01&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 7500, "key": "國定連假延伸|TPE-HAN|2027-02-26|2027-03-01|越捷航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 11773, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-13", "p": 11773}], "first_seen": "2026-12-13T13:34:16+08:00", "last_updated": "2026-12-13T13:34:16+08:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "HAN", "destination_city": "河內", "country": "越南", "region": "sea", "airline": "中華航空", "depart_date": "2027-01-14", "return_date": "2027-01-17", "depart_time": "14:10→16:30 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-01-15"], "nights": 3, "price_twd": 10078, "original_roundtrip_twd": null, "is_lcc": false, "baggage_fee_twd": 0, "baggage": "直飛｜傳統航空（通常含 23kg 托運）", "price_level": "typical", "typical_price_range": [5500, 8700], "hotel_per_person_twd": 3600, "total_package_per_person_twd": 13678, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20HAN%20from%20TPE%20on%202027-01-14%20through%202027-01-17&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 7500, "key": "短線週末請假|TPE-HAN|2027-01-14|2027-01-17|中華航空", "status": "unchanged", "previous_price_twd": 10078, "lowest_price_twd": 10078, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-13", "p": 10078}, {"t": "2026-12-13", "p": 10078}], "first_seen": "2026-12-13T13:34:16+08:00", "last_updated": "2026-12-13T13:34:16+08:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "KIX", "destination_city": "大阪", "country": "日本", "region": "jp_kr", "airline": "捷星日本航空", "depart_date": "2027-01-14", "return_date": "2027-01-17", "depart_time": "02:30→06:00 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-01-15"], "nights": 3, "price_twd": 9198, "original_roundtrip_twd": null, "is_lcc": true, "baggage_fee_twd": 1800, "baggage": "直飛｜廉航裸票（來回托運預估 +NT$1,800）", "price_level": "typical", "typical_price_range": [7900, 12000], "hotel_per_person_twd": 6300, "total_package_per_person_twd": 15498, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20KIX%20from%20TPE%20on%202027-01-14%20through%202027-01-17&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "短線週末請假|TPE-KIX|2027-01-14|2027-01-17|捷星日本航空", "status": "unchanged", "previous_price_twd": 8618, "lowest_price_twd": 8618, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-15", "p": 8618}, {"t": "2026-12-15", "p": 9198}], "first_seen": "2026-12-15T13:12:18+08:00", "last_updated": "2026-12-15T13:12:18+08:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "KMJ", "destination_city": "熊本", "country": "日本", "region": "jp_kr", "airline": "星宇航空", "depart_date": "2027-01-14", "return_date": "2027-01-17", "depart_time": "07:30→10:35 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-01-15"], "nights": 3, "price_twd": 14853, "original_roundtrip_twd": null, "is_lcc": false, "baggage_fee_twd": 0, "baggage": "直飛｜傳統航空（通常含 23kg 托運）", "price_level": "typical", "typical_price_range": [12500, 26000], "hotel_per_person_twd": 5400, "total_package_per_person_twd": 20253, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20KMJ%20from%20TPE%20on%202027-01-14%20through%202027-01-17&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "短線週末請假|TPE-KMJ|2027-01-14|2027-01-17|星宇航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 14853, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-15", "p": 14853}], "first_seen": "2026-12-15T13:12:18+08:00", "last_updated": "2026-12-15T13:12:18+08:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "KMJ", "destination_city": "熊本", "country": "日本", "region": "jp_kr", "airline": "中華航空", "depart_date": "2027-01-14", "return_date": "2027-01-17", "depart_time": "14:30→17:30 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-01-15"], "nights": 3, "price_twd": 16133, "original_roundtrip_twd": null, "is_lcc": false, "baggage_fee_twd": 0, "baggage": "直飛｜傳統航空（通常含 23kg 托運）", "price_level": "typical", "typical_price_range": [12500, 26000], "hotel_per_person_twd": 5400, "total_package_per_person_twd": 21533, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20KMJ%20from%20TPE%20on%202027-01-14%20through%202027-01-17&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "短線週末請假|TPE-KMJ|2027-01-14|2027-01-17|中華航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 16133, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-15", "p": 16133}], "first_seen": "2026-12-15T13:12:18+08:00", "last_updated": "2026-12-15T13:12:18+08:00"}, {"strategy": "國定連假延伸", "strategy_label": "228 和平紀念日連假請 1 天", "origin": "TPE", "destination": "KIX", "destination_city": "大阪", "country": "日本", "region": "jp_kr", "airline": "捷星日本航空", "depart_date": "2027-02-26", "return_date": "2027-03-01", "depart_time": "18:15→21:45 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-02-26"], "nights": 3, "price_twd": 13858, "original_roundtrip_twd": null, "is_lcc": true, "baggage_fee_twd": 1800, "baggage": "直飛｜廉航裸票（來回托運預估 +NT$1,800）", "price_level": "typical", "typical_price_range": [9400, 17000], "hotel_per_person_twd": 6300, "total_package_per_person_twd": 20158, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20KIX%20from%20TPE%20on%202027-02-26%20through%202027-03-01&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "國定連假延伸|TPE-KIX|2027-02-26|2027-03-01|捷星日本航空", "status": "unchanged", "previous_price_twd": 11150, "lowest_price_twd": 11150, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-15", "p": 13772}, {"t": "2026-12-17", "p": 11150}, {"t": "2026-12-19", "p": 13858}], "first_seen": "2026-12-15T13:12:18+08:00", "last_updated": "2026-12-19T12:09:23+08:00"}, {"strategy": "國定連假延伸", "strategy_label": "228 和平紀念日連假請 1 天", "origin": "TPE", "destination": "KIX", "destination_city": "大阪", "country": "日本", "region": "jp_kr", "airline": "台灣虎航", "depart_date": "2027-02-26", "return_date": "2027-03-01", "depart_time": "14:40→17:55 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-02-26"], "nights": 3, "price_twd": 13606, "original_roundtrip_twd": null, "is_lcc": true, "baggage_fee_twd": 1800, "baggage": "直飛｜廉航裸票（來回托運預估 +NT$1,800）", "price_level": "typical", "typical_price_range": [9400, 17000], "hotel_per_person_twd": 6300, "total_package_per_person_twd": 19906, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20KIX%20from%20TPE%20on%202027-02-26%20through%202027-03-01&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "國定連假延伸|TPE-KIX|2027-02-26|2027-03-01|台灣虎航", "status": "unchanged", "previous_price_twd": 12786, "lowest_price_twd": 12786, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-15", "p": 14106}, {"t": "2026-12-17", "p": 12786}, {"t": "2026-12-19", "p": 13606}], "first_seen": "2026-12-15T13:12:18+08:00", "last_updated": "2026-12-19T12:09:23+08:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "FUK", "destination_city": "福岡", "country": "日本", "region": "jp_kr", "airline": "台灣虎航", "depart_date": "2027-01-14", "return_date": "2027-01-17", "depart_time": "06:45→10:00 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-01-15"], "nights": 3, "price_twd": 11442, "original_roundtrip_twd": null, "is_lcc": true, "baggage_fee_twd": 1800, "baggage": "直飛｜廉航裸票（來回托運預估 +NT$1,800）", "price_level": "typical", "typical_price_range": [8300, 14500], "hotel_per_person_twd": 5700, "total_package_per_person_twd": 17142, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20FUK%20from%20TPE%20on%202027-01-14%20through%202027-01-17&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "短線週末請假|TPE-FUK|2027-01-14|2027-01-17|台灣虎航", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 11442, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-15", "p": 11442}], "first_seen": "2026-12-15T13:12:18+08:00", "last_updated": "2026-12-15T13:12:18+08:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "FUK", "destination_city": "福岡", "country": "日本", "region": "jp_kr", "airline": "亞洲航空", "depart_date": "2027-01-14", "return_date": "2027-01-17", "depart_time": "12:00→15:20 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-01-15"], "nights": 3, "price_twd": 11739, "original_roundtrip_twd": null, "is_lcc": false, "baggage_fee_twd": 0, "baggage": "直飛｜傳統航空（通常含 23kg 托運）", "price_level": "typical", "typical_price_range": [8300, 14500], "hotel_per_person_twd": 5700, "total_package_per_person_twd": 17439, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20FUK%20from%20TPE%20on%202027-01-14%20through%202027-01-17&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "短線週末請假|TPE-FUK|2027-01-14|2027-01-17|亞洲航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 11739, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-15", "p": 11739}], "first_seen": "2026-12-15T13:12:18+08:00", "last_updated": "2026-12-15T13:12:18+08:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "CNX", "destination_city": "清邁", "country": "泰國", "region": "sea", "airline": "泰國亞洲航空", "depart_date": "2027-01-14", "return_date": "2027-01-17", "depart_time": "18:55→22:00 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-01-15"], "nights": 3, "price_twd": 14463, "original_roundtrip_twd": null, "is_lcc": false, "baggage_fee_twd": 0, "baggage": "直飛｜傳統航空（通常含 23kg 托運）", "price_level": "typical", "typical_price_range": [7700, 13500], "hotel_per_person_twd": 3600, "total_package_per_person_twd": 18063, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20CNX%20from%20TPE%20on%202027-01-14%20through%202027-01-17&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 7500, "key": "短線週末請假|TPE-CNX|2027-01-14|2027-01-17|泰國亞洲航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 14463, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-15", "p": 14463}], "first_seen": "2026-12-15T13:12:18+08:00", "last_updated": "2026-12-15T13:12:18+08:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "CNX", "destination_city": "清邁", "country": "泰國", "region": "sea", "airline": "中華航空", "depart_date": "2027-01-14", "return_date": "2027-01-17", "depart_time": "07:20→10:25 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-01-15"], "nights": 3, "price_twd": 18258, "original_roundtrip_twd": null, "is_lcc": false, "baggage_fee_twd": 0, "baggage": "直飛｜傳統航空（通常含 23kg 托運）", "price_level": "typical", "typical_price_range": [7700, 13500], "hotel_per_person_twd": 3600, "total_package_per_person_twd": 21858, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20CNX%20from%20TPE%20on%202027-01-14%20through%202027-01-17&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 7500, "key": "短線週末請假|TPE-CNX|2027-01-14|2027-01-17|中華航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 18258, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-15", "p": 18258}], "first_seen": "2026-12-15T13:12:18+08:00", "last_updated": "2026-12-15T13:12:18+08:00"}, {"strategy": "國定連假延伸", "strategy_label": "228 和平紀念日連假請 1 天", "origin": "TPE", "destination": "KMJ", "destination_city": "熊本", "country": "日本", "region": "jp_kr", "airline": "中華航空", "depart_date": "2027-02-26", "return_date": "2027-03-01", "depart_time": "14:30→17:30 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-02-26"], "nights": 3, "price_twd": 19764, "original_roundtrip_twd": null, "is_lcc": false, "baggage_fee_twd": 0, "baggage": "直飛｜傳統航空（通常含 23kg 托運）", "price_level": "low", "typical_price_range": [19500, 29000], "hotel_per_person_twd": 5400, "total_package_per_person_twd": 25164, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20KMJ%20from%20TPE%20on%202027-02-26%20through%202027-03-01&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "國定連假延伸|TPE-KMJ|2027-02-26|2027-03-01|中華航空", "status": "unchanged", "previous_price_twd": 19758, "lowest_price_twd": 19758, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-15", "p": 19758}, {"t": "2026-12-17", "p": 19762}, {"t": "2026-12-19", "p": 19762}, {"t": "2026-12-22", "p": 19764}], "first_seen": "2026-12-15T13:12:18+08:00", "last_updated": "2026-12-22T12:19:09+08:00"}, {"strategy": "國定連假延伸", "strategy_label": "228 和平紀念日連假請 1 天", "origin": "TPE", "destination": "KMJ", "destination_city": "熊本", "country": "日本", "region": "jp_kr", "airline": "星宇航空", "depart_date": "2027-02-26", "return_date": "2027-03-01", "depart_time": "07:30→10:35 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-02-26"], "nights": 3, "price_twd": 18683, "original_roundtrip_twd": null, "is_lcc": false, "baggage_fee_twd": 0, "baggage": "直飛｜傳統航空（通常含 23kg 托運）", "price_level": "low", "typical_price_range": [19500, 29000], "hotel_per_person_twd": 5400, "total_package_per_person_twd": 24083, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20KMJ%20from%20TPE%20on%202027-02-26%20through%202027-03-01&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "國定連假延伸|TPE-KMJ|2027-02-26|2027-03-01|星宇航空", "status": "unchanged", "previous_price_twd": 14235, "lowest_price_twd": 14235, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-15", "p": 20981}, {"t": "2026-12-17", "p": 14235}, {"t": "2026-12-19", "p": 16904}, {"t": "2026-12-22", "p": 18683}], "first_seen": "2026-12-15T13:12:18+08:00", "last_updated": "2026-12-22T12:19:09+08:00"}, {"strategy": "國定連假延伸", "strategy_label": "228 和平紀念日連假請 1 天", "origin": "TPE", "destination": "BKK", "destination_city": "曼谷", "country": "泰國", "region": "sea", "airline": "THAI", "depart_date": "2027-02-26", "return_date": "2027-03-01", "depart_time": "13:55→16:50 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-02-26"], "nights": 3, "price_twd": 13871, "original_roundtrip_twd": null, "is_lcc": false, "baggage_fee_twd": 0, "baggage": "直飛｜傳統航空（通常含 23kg 托運）", "price_level": "typical", "typical_price_range": [8300, 15500], "hotel_per_person_twd": 4200, "total_package_per_person_twd": 18071, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20TPE%20on%202027-02-26%20through%202027-03-01&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 7500, "key": "國定連假延伸|TPE-BKK|2027-02-26|2027-03-01|THAI", "status": "unchanged", "previous_price_twd": 11776, "lowest_price_twd": 11776, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-15", "p": 11777}, {"t": "2026-12-15", "p": 13634}, {"t": "2026-12-17", "p": 13077}, {"t": "2026-12-17", "p": 13640}, {"t": "2026-12-19", "p": 11776}, {"t": "2026-12-22", "p": 13871}], "first_seen": "2026-12-15T13:12:18+08:00", "last_updated": "2026-12-22T12:19:09+08:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "BKK", "destination_city": "曼谷", "country": "泰國", "region": "sea", "airline": "長榮航空", "depart_date": "2027-01-14", "return_date": "2027-01-17", "depart_time": "22:30→01:25 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-01-15"], "nights": 3, "price_twd": 9716, "original_roundtrip_twd": null, "is_lcc": false, "baggage_fee_twd": 0, "baggage": "直飛｜傳統航空（通常含 23kg 托運）", "price_level": "typical", "typical_price_range": [7200, 12500], "hotel_per_person_twd": 4200, "total_package_per_person_twd": 13916, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20TPE%20on%202027-01-14%20through%202027-01-17&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 7500, "key": "短線週末請假|TPE-BKK|2027-01-14|2027-01-17|長榮航空", "status": "unchanged", "previous_price_twd": 9716, "lowest_price_twd": 9716, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-15", "p": 9716}, {"t": "2026-12-15", "p": 9716}], "first_seen": "2026-12-15T13:12:18+08:00", "last_updated": "2026-12-15T13:12:18+08:00"}, {"strategy": "國定連假延伸", "strategy_label": "228 和平紀念日連假請 1 天", "origin": "TPE", "destination": "CNX", "destination_city": "清邁", "country": "泰國", "region": "sea", "airline": "長榮航空", "depart_date": "2027-02-26", "return_date": "2027-03-01", "depart_time": "07:30→10:35 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-02-26"], "nights": 3, "price_twd": 17776, "original_roundtrip_twd": null, "is_lcc": false, "baggage_fee_twd": 0, "baggage": "直飛｜傳統航空（通常含 23kg 托運）", "price_level": "typical", "typical_price_range": [8100, 15000], "hotel_per_person_twd": 3600, "total_package_per_person_twd": 21376, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20CNX%20from%20TPE%20on%202027-02-26%20through%202027-03-01&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 7500, "key": "國定連假延伸|TPE-CNX|2027-02-26|2027-03-01|長榮航空", "status": "price_drop", "previous_price_twd": 17777, "lowest_price_twd": 17776, "drop_amount_twd": 1, "drop_pct": 0.0, "price_series": [{"t": "2026-12-15", "p": 17777}, {"t": "2026-12-17", "p": 17781}, {"t": "2026-12-19", "p": 17776}], "first_seen": "2026-12-15T13:12:18+08:00", "last_updated": "2026-12-19T12:09:23+08:00"}, {"strategy": "國定連假延伸", "strategy_label": "228 和平紀念日連假請 1 天", "origin": "TPE", "destination": "CNX", "destination_city": "清邁", "country": "泰國", "region": "sea", "airline": "中華航空", "depart_date": "2027-02-26", "return_date": "2027-03-01", "depart_time": "07:20→10:25 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-02-26"], "nights": 3, "price_twd": 17510, "original_roundtrip_twd": null, "is_lcc": false, "baggage_fee_twd": 0, "baggage": "直飛｜傳統航空（通常含 23kg 托運）", "price_level": "typical", "typical_price_range": [8100, 15000], "hotel_per_person_twd": 3600, "total_package_per_person_twd": 21110, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20CNX%20from%20TPE%20on%202027-02-26%20through%202027-03-01&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 7500, "key": "國定連假延伸|TPE-CNX|2027-02-26|2027-03-01|中華航空", "status": "price_drop", "previous_price_twd": 17958, "lowest_price_twd": 17510, "drop_amount_twd": 448, "drop_pct": 2.5, "price_series": [{"t": "2026-12-15", "p": 17958}, {"t": "2026-12-19", "p": 17510}], "first_seen": "2026-12-15T13:12:18+08:00", "last_updated": "2026-12-19T12:09:23+08:00"}, {"strategy": "國定連假延伸", "strategy_label": "228 和平紀念日連假請 1 天", "origin": "TPE", "destination": "FUK", "destination_city": "福岡", "country": "日本", "region": "jp_kr", "airline": "台灣虎航", "depart_date": "2027-02-26", "return_date": "2027-03-01", "depart_time": "06:45→10:00 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-02-26"], "nights": 3, "price_twd": 12257, "original_roundtrip_twd": null, "is_lcc": true, "baggage_fee_twd": 1800, "baggage": "直飛｜廉航裸票（來回托運預估 +NT$1,800）", "price_level": "typical", "typical_price_range": [10500, 20500], "hotel_per_person_twd": 5700, "total_package_per_person_twd": 17957, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20FUK%20from%20TPE%20on%202027-02-26%20through%202027-03-01&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "國定連假延伸|TPE-FUK|2027-02-26|2027-03-01|台灣虎航", "status": "unchanged", "previous_price_twd": 12178, "lowest_price_twd": 12178, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-15", "p": 12281}, {"t": "2026-12-17", "p": 13973}, {"t": "2026-12-19", "p": 12178}, {"t": "2026-12-22", "p": 12257}], "first_seen": "2026-12-15T13:12:18+08:00", "last_updated": "2026-12-22T12:19:09+08:00"}, {"strategy": "國定連假延伸", "strategy_label": "228 和平紀念日連假請 1 天", "origin": "TPE", "destination": "FUK", "destination_city": "福岡", "country": "日本", "region": "jp_kr", "airline": "中華航空", "depart_date": "2027-02-26", "return_date": "2027-03-01", "depart_time": "06:50→10:00 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-02-26"], "nights": 3, "price_twd": 17404, "original_roundtrip_twd": null, "is_lcc": false, "baggage_fee_twd": 0, "baggage": "直飛｜傳統航空（通常含 23kg 托運）", "price_level": "typical", "typical_price_range": [10500, 20500], "hotel_per_person_twd": 5700, "total_package_per_person_twd": 23104, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20FUK%20from%20TPE%20on%202027-02-26%20through%202027-03-01&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "國定連假延伸|TPE-FUK|2027-02-26|2027-03-01|中華航空", "status": "unchanged", "previous_price_twd": 16438, "lowest_price_twd": 16438, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-15", "p": 16438}, {"t": "2026-12-19", "p": 17402}, {"t": "2026-12-22", "p": 17404}], "first_seen": "2026-12-15T13:12:18+08:00", "last_updated": "2026-12-22T12:19:09+08:00"}, {"strategy": "短線週末請假", "strategy_label": "請 2 天小連假", "origin": "TPE", "destination": "KMJ", "destination_city": "熊本", "country": "日本", "region": "jp_kr", "airline": "中華航空", "depart_date": "2027-01-15", "return_date": "2027-01-18", "depart_time": "14:30→17:30 (直飛)", "return_time": "依實際回程班次", "leave_days": 2, "leave_dates": ["2027-01-15", "2027-01-18"], "nights": 3, "price_twd": 12877, "original_roundtrip_twd": null, "is_lcc": false, "baggage_fee_twd": 0, "baggage": "直飛｜傳統航空（通常含 23kg 托運）", "price_level": "typical", "typical_price_range": [12000, 26000], "hotel_per_person_twd": 5400, "total_package_per_person_twd": 18277, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20KMJ%20from%20TPE%20on%202027-01-15%20through%202027-01-18&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "短線週末請假|TPE-KMJ|2027-01-15|2027-01-18|中華航空", "status": "price_drop", "previous_price_twd": 13881, "lowest_price_twd": 12877, "drop_amount_twd": 1004, "drop_pct": 7.2, "price_series": [{"t": "2026-12-17", "p": 13881}, {"t": "2026-12-19", "p": 12877}], "first_seen": "2026-12-17T12:10:27+08:00", "last_updated": "2026-12-19T12:09:23+08:00"}, {"strategy": "短線週末請假", "strategy_label": "請 2 天小連假", "origin": "TPE", "destination": "KMJ", "destination_city": "熊本", "country": "日本", "region": "jp_kr", "airline": "星宇航空", "depart_date": "2027-01-15", "return_date": "2027-01-18", "depart_time": "07:30→10:35 (直飛)", "return_time": "依實際回程班次", "leave_days": 2, "leave_dates": ["2027-01-15", "2027-01-18"], "nights": 3, "price_twd": 14856, "original_roundtrip_twd": null, "is_lcc": false, "baggage_fee_twd": 0, "baggage": "直飛｜傳統航空（通常含 23kg 托運）", "price_level": "typical", "typical_price_range": [12000, 26000], "hotel_per_person_twd": 5400, "total_package_per_person_twd": 20256, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20KMJ%20from%20TPE%20on%202027-01-15%20through%202027-01-18&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "短線週末請假|TPE-KMJ|2027-01-15|2027-01-18|星宇航空", "status": "price_drop", "previous_price_twd": 16011, "lowest_price_twd": 14856, "drop_amount_twd": 1155, "drop_pct": 7.2, "price_series": [{"t": "2026-12-17", "p": 16011}, {"t": "2026-12-19", "p": 14856}], "first_seen": "2026-12-17T12:10:27+08:00", "last_updated": "2026-12-19T12:09:23+08:00"}, {"strategy": "短線週末請假", "strategy_label": "請 2 天小連假", "origin": "TPE", "destination": "KIX", "destination_city": "大阪", "country": "日本", "region": "jp_kr", "airline": "樂桃航空", "depart_date": "2027-01-15", "return_date": "2027-01-18", "depart_time": "18:50→22:20 (直飛)", "return_time": "依實際回程班次", "leave_days": 2, "leave_dates": ["2027-01-15", "2027-01-18"], "nights": 3, "price_twd": 8452, "original_roundtrip_twd": null, "is_lcc": true, "baggage_fee_twd": 1800, "baggage": "直飛｜廉航裸票（來回托運預估 +NT$1,800）", "price_level": "typical", "typical_price_range": [7900, 12000], "hotel_per_person_twd": 6300, "total_package_per_person_twd": 14752, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20KIX%20from%20TPE%20on%202027-01-15%20through%202027-01-18&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": true, "budget_twd": 8500, "key": "短線週末請假|TPE-KIX|2027-01-15|2027-01-18|樂桃航空", "status": "price_drop", "previous_price_twd": 8731, "lowest_price_twd": 8452, "drop_amount_twd": 279, "drop_pct": 3.2, "price_series": [{"t": "2026-12-17", "p": 8731}, {"t": "2026-12-17", "p": 9931}, {"t": "2026-12-19", "p": 8452}], "first_seen": "2026-12-17T12:10:27+08:00", "last_updated": "2026-12-19T12:09:23+08:00"}, {"strategy": "短線週末請假", "strategy_label": "請 2 天小連假", "origin": "TPE", "destination": "BKK", "destination_city": "曼谷", "country": "泰國", "region": "sea", "airline": "THAI", "depart_date": "2027-01-15", "return_date": "2027-01-18", "depart_time": "13:55→16:50 (直飛)", "return_time": "依實際回程班次", "leave_days": 2, "leave_dates": ["2027-01-15", "2027-01-18"], "nights": 3, "price_twd": 12749, "original_roundtrip_twd": null, "is_lcc": false, "baggage_fee_twd": 0, "baggage": "直飛｜傳統航空（通常含 23kg 托運）", "price_level": "typical", "typical_price_range": [7600, 12500], "hotel_per_person_twd": 4200, "total_package_per_person_twd": 16949, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20TPE%20on%202027-01-15%20through%202027-01-18&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 7500, "key": "短線週末請假|TPE-BKK|2027-01-15|2027-01-18|THAI", "status": "unchanged", "previous_price_twd": 10426, "lowest_price_twd": 10426, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-17", "p": 10426}, {"t": "2026-12-17", "p": 12364}, {"t": "2026-12-19", "p": 11455}, {"t": "2026-12-19", "p": 12749}], "first_seen": "2026-12-17T12:10:27+08:00", "last_updated": "2026-12-19T12:09:23+08:00"}, {"strategy": "國定連假延伸", "strategy_label": "228 和平紀念日連假請 1 天", "origin": "TPE", "destination": "FUK", "destination_city": "福岡", "country": "日本", "region": "jp_kr", "airline": "亞洲航空", "depart_date": "2027-02-26", "return_date": "2027-03-01", "depart_time": "11:55→15:20 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-02-26"], "nights": 3, "price_twd": 18123, "original_roundtrip_twd": null, "is_lcc": false, "baggage_fee_twd": 0, "baggage": "直飛｜傳統航空（通常含 23kg 托運）", "price_level": "typical", "typical_price_range": [10000, 20500], "hotel_per_person_twd": 5700, "total_package_per_person_twd": 23823, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20FUK%20from%20TPE%20on%202027-02-26%20through%202027-03-01&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "國定連假延伸|TPE-FUK|2027-02-26|2027-03-01|亞洲航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 18123, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-17", "p": 18123}], "first_seen": "2026-12-17T12:10:27+08:00", "last_updated": "2026-12-17T12:10:27+08:00"}, {"strategy": "短線週末請假", "strategy_label": "請 2 天小連假", "origin": "TPE", "destination": "CNX", "destination_city": "清邁", "country": "泰國", "region": "sea", "airline": "泰國亞洲航空", "depart_date": "2027-01-15", "return_date": "2027-01-18", "depart_time": "18:55→22:00 (直飛)", "return_time": "依實際回程班次", "leave_days": 2, "leave_dates": ["2027-01-15", "2027-01-18"], "nights": 3, "price_twd": 14797, "original_roundtrip_twd": null, "is_lcc": false, "baggage_fee_twd": 0, "baggage": "直飛｜傳統航空（通常含 23kg 托運）", "price_level": "typical", "typical_price_range": [7700, 13500], "hotel_per_person_twd": 3600, "total_package_per_person_twd": 18397, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20CNX%20from%20TPE%20on%202027-01-15%20through%202027-01-18&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 7500, "key": "短線週末請假|TPE-CNX|2027-01-15|2027-01-18|泰國亞洲航空", "status": "unchanged", "previous_price_twd": 14797, "lowest_price_twd": 14797, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-17", "p": 14797}, {"t": "2026-12-19", "p": 14797}], "first_seen": "2026-12-17T12:10:27+08:00", "last_updated": "2026-12-19T12:09:23+08:00"}, {"strategy": "短線週末請假", "strategy_label": "請 2 天小連假", "origin": "TPE", "destination": "CNX", "destination_city": "清邁", "country": "泰國", "region": "sea", "airline": "中華航空", "depart_date": "2027-01-15", "return_date": "2027-01-18", "depart_time": "07:20→10:25 (直飛)", "return_time": "依實際回程班次", "leave_days": 2, "leave_dates": ["2027-01-15", "2027-01-18"], "nights": 3, "price_twd": 22211, "original_roundtrip_twd": null, "is_lcc": false, "baggage_fee_twd": 0, "baggage": "直飛｜傳統航空（通常含 23kg 托運）", "price_level": "typical", "typical_price_range": [7700, 13500], "hotel_per_person_twd": 3600, "total_package_per_person_twd": 25811, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20CNX%20from%20TPE%20on%202027-01-15%20through%202027-01-18&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 7500, "key": "短線週末請假|TPE-CNX|2027-01-15|2027-01-18|中華航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 22211, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-17", "p": 22211}], "first_seen": "2026-12-17T12:10:27+08:00", "last_updated": "2026-12-17T12:10:27+08:00"}, {"strategy": "國定連假延伸", "strategy_label": "228 和平紀念日連假請 1 天", "origin": "TPE", "destination": "CNX", "destination_city": "清邁", "country": "泰國", "region": "sea", "airline": "星宇航空", "depart_date": "2027-02-26", "return_date": "2027-03-01", "depart_time": "13:05→16:00 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-02-26"], "nights": 3, "price_twd": 17510, "original_roundtrip_twd": null, "is_lcc": false, "baggage_fee_twd": 0, "baggage": "直飛｜傳統航空（通常含 23kg 托運）", "price_level": "typical", "typical_price_range": [8100, 14500], "hotel_per_person_twd": 3600, "total_package_per_person_twd": 21110, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20CNX%20from%20TPE%20on%202027-02-26%20through%202027-03-01&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 7500, "key": "國定連假延伸|TPE-CNX|2027-02-26|2027-03-01|星宇航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 17510, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-17", "p": 17510}], "first_seen": "2026-12-17T12:10:27+08:00", "last_updated": "2026-12-17T12:10:27+08:00"}, {"strategy": "短線週末請假", "strategy_label": "請 2 天小連假", "origin": "TPE", "destination": "KIX", "destination_city": "大阪", "country": "日本", "region": "jp_kr", "airline": "捷星日本航空", "depart_date": "2027-01-15", "return_date": "2027-01-18", "depart_time": "18:15→21:45 (直飛)", "return_time": "依實際回程班次", "leave_days": 2, "leave_dates": ["2027-01-15", "2027-01-18"], "nights": 3, "price_twd": 8905, "original_roundtrip_twd": null, "is_lcc": true, "baggage_fee_twd": 1800, "baggage": "直飛｜廉航裸票（來回托運預估 +NT$1,800）", "price_level": "typical", "typical_price_range": [7900, 12000], "hotel_per_person_twd": 6300, "total_package_per_person_twd": 15205, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20KIX%20from%20TPE%20on%202027-01-15%20through%202027-01-18&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "短線週末請假|TPE-KIX|2027-01-15|2027-01-18|捷星日本航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 8905, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-19", "p": 8905}], "first_seen": "2026-12-19T12:09:23+08:00", "last_updated": "2026-12-19T12:09:23+08:00"}, {"strategy": "短線週末請假", "strategy_label": "請 2 天小連假", "origin": "TPE", "destination": "FUK", "destination_city": "福岡", "country": "日本", "region": "jp_kr", "airline": "亞洲航空", "depart_date": "2027-01-15", "return_date": "2027-01-18", "depart_time": "11:55→15:20 (直飛)", "return_time": "依實際回程班次", "leave_days": 2, "leave_dates": ["2027-01-15", "2027-01-18"], "nights": 3, "price_twd": 10768, "original_roundtrip_twd": null, "is_lcc": false, "baggage_fee_twd": 0, "baggage": "直飛｜傳統航空（通常含 23kg 托運）", "price_level": "typical", "typical_price_range": [8300, 14000], "hotel_per_person_twd": 5700, "total_package_per_person_twd": 16468, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20FUK%20from%20TPE%20on%202027-01-15%20through%202027-01-18&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "短線週末請假|TPE-FUK|2027-01-15|2027-01-18|亞洲航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 10768, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-19", "p": 10768}], "first_seen": "2026-12-19T12:09:23+08:00", "last_updated": "2026-12-19T12:09:23+08:00"}, {"strategy": "短線週末請假", "strategy_label": "請 2 天小連假", "origin": "TPE", "destination": "FUK", "destination_city": "福岡", "country": "日本", "region": "jp_kr", "airline": "長榮航空", "depart_date": "2027-01-15", "return_date": "2027-01-18", "depart_time": "16:25→19:55 (直飛)", "return_time": "依實際回程班次", "leave_days": 2, "leave_dates": ["2027-01-15", "2027-01-18"], "nights": 3, "price_twd": 13156, "original_roundtrip_twd": null, "is_lcc": false, "baggage_fee_twd": 0, "baggage": "直飛｜傳統航空（通常含 23kg 托運）", "price_level": "typical", "typical_price_range": [8300, 14000], "hotel_per_person_twd": 5700, "total_package_per_person_twd": 18856, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20FUK%20from%20TPE%20on%202027-01-15%20through%202027-01-18&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "短線週末請假|TPE-FUK|2027-01-15|2027-01-18|長榮航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 13156, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-19", "p": 13156}], "first_seen": "2026-12-19T12:09:23+08:00", "last_updated": "2026-12-19T12:09:23+08:00"}, {"strategy": "短線週末請假", "strategy_label": "請 2 天小連假", "origin": "TPE", "destination": "CNX", "destination_city": "清邁", "country": "泰國", "region": "sea", "airline": "泰國獅航", "depart_date": "2027-01-15", "return_date": "2027-01-18", "depart_time": "21:20→21:45 (轉機 1 次)", "return_time": "依實際回程班次", "leave_days": 2, "leave_dates": ["2027-01-15", "2027-01-18"], "nights": 3, "price_twd": 11924, "original_roundtrip_twd": null, "is_lcc": false, "baggage_fee_twd": 0, "baggage": "轉機 1 次｜傳統航空（通常含 23kg 托運）", "price_level": "typical", "typical_price_range": [7700, 13500], "hotel_per_person_twd": 3600, "total_package_per_person_twd": 15524, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20CNX%20from%20TPE%20on%202027-01-15%20through%202027-01-18&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 7500, "key": "短線週末請假|TPE-CNX|2027-01-15|2027-01-18|泰國獅航", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 11924, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-19", "p": 11924}], "first_seen": "2026-12-19T12:09:23+08:00", "last_updated": "2026-12-19T12:09:23+08:00"}, {"strategy": "國定連假延伸", "strategy_label": "228 和平紀念日連假請 1 天", "origin": "TPE", "destination": "BKK", "destination_city": "曼谷", "country": "泰國", "region": "sea", "airline": "泰越捷航空", "depart_date": "2027-02-26", "return_date": "2027-03-01", "depart_time": "15:15→18:10 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-02-26"], "nights": 3, "price_twd": 14630, "original_roundtrip_twd": null, "is_lcc": true, "baggage_fee_twd": 1800, "baggage": "直飛｜廉航裸票（來回托運預估 +NT$1,800）", "price_level": "typical", "typical_price_range": [8300, 15500], "hotel_per_person_twd": 4200, "total_package_per_person_twd": 18830, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20TPE%20on%202027-02-26%20through%202027-03-01&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 7500, "key": "國定連假延伸|TPE-BKK|2027-02-26|2027-03-01|泰越捷航空", "status": "unchanged", "previous_price_twd": 11553, "lowest_price_twd": 11553, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-19", "p": 11553}, {"t": "2026-12-22", "p": 14630}], "first_seen": "2026-12-19T12:09:23+08:00", "last_updated": "2026-12-22T12:19:09+08:00"}, {"strategy": "連假反向外站", "strategy_label": "清明／兒童節 外站反向 (KIX→TPE→KIX)", "origin": "TPE", "destination": "KIX", "destination_city": "大阪", "country": "日本", "region": "jp_kr", "airline": "樂桃航空", "depart_date": "2027-04-02", "return_date": "2027-04-07", "depart_time": "07:50→09:55 (直飛)", "return_time": "依實際回程班次", "leave_days": 2, "leave_dates": ["2027-04-02", "2027-04-07"], "nights": 5, "price_twd": 9425, "original_roundtrip_twd": null, "baggage": "直飛｜廉航裸票（來回托運預估 +NT$1,800）", "hotel_per_person_twd": 10500, "total_package_per_person_twd": 19925, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20TPE%20from%20KIX%20on%202027-04-02%20through%202027-04-07&curr=TWD&hl=zh-TW", "is_reverse": true, "is_split": false, "within_budget": false, "budget_twd": 6500, "key": "連假反向外站|TPE-KIX|2027-04-02|2027-04-07|樂桃航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 9425, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-20", "p": 9425}], "first_seen": "2026-12-20T12:05:12+08:00", "last_updated": "2026-12-20T12:05:12+08:00"}, {"strategy": "單程拆買省15%+", "strategy_label": "清明／兒童節 單程拆買省 5%", "origin": "TPE", "destination": "KIX", "destination_city": "大阪", "country": "日本", "region": "jp_kr", "airline": "樂桃航空＋樂桃航空", "depart_date": "2027-04-03", "return_date": "2027-04-06", "depart_time": "18:15→22:00 (直飛)", "return_time": "07:50→09:55 (直飛)", "leave_days": 0, "leave_dates": [], "nights": 3, "price_twd": 21969, "original_roundtrip_twd": 23150, "baggage": "拆買兩張單程票｜依各航司規則", "hotel_per_person_twd": 6300, "total_package_per_person_twd": 28269, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20KIX%20from%20TPE%20on%202027-04-03%20through%202027-04-06&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": true, "within_budget": false, "budget_twd": 8500, "key": "單程拆買省15%+|TPE-KIX|2027-04-03|2027-04-06|樂桃航空＋樂桃航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 21969, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-20", "p": 21969}], "first_seen": "2026-12-20T12:05:12+08:00", "last_updated": "2026-12-20T12:05:12+08:00"}, {"strategy": "連假反向外站", "strategy_label": "清明／兒童節 外站反向 (BKK→TPE→BKK)", "origin": "TPE", "destination": "BKK", "destination_city": "曼谷", "country": "泰國", "region": "sea", "airline": "長榮航空", "depart_date": "2027-04-02", "return_date": "2027-04-07", "depart_time": "01:35→06:20 (直飛)", "return_time": "依實際回程班次", "leave_days": 2, "leave_dates": ["2027-04-02", "2027-04-07"], "nights": 5, "price_twd": 10241, "original_roundtrip_twd": null, "baggage": "直飛｜傳統航空（通常含 23kg 托運）", "hotel_per_person_twd": 7000, "total_package_per_person_twd": 17241, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20TPE%20from%20BKK%20on%202027-04-02%20through%202027-04-07&curr=TWD&hl=zh-TW", "is_reverse": true, "is_split": false, "within_budget": false, "budget_twd": 5500, "key": "連假反向外站|TPE-BKK|2027-04-02|2027-04-07|長榮航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 10241, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-20", "p": 10241}], "first_seen": "2026-12-20T12:05:12+08:00", "last_updated": "2026-12-20T12:05:12+08:00"}, {"strategy": "單程拆買省15%+", "strategy_label": "清明／兒童節 單程拆買 (直買較省)", "origin": "TPE", "destination": "BKK", "destination_city": "曼谷", "country": "泰國", "region": "sea", "airline": "THAI＋泰越捷航空", "depart_date": "2027-04-03", "return_date": "2027-04-06", "depart_time": "18:50→21:35 (直飛)", "return_time": "01:55→06:45 (直飛)", "leave_days": 0, "leave_dates": [], "nights": 3, "price_twd": 12831, "original_roundtrip_twd": 12885, "baggage": "拆買兩張單程票｜依各航司規則", "hotel_per_person_twd": 4200, "total_package_per_person_twd": 17031, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20TPE%20on%202027-04-03%20through%202027-04-06&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": true, "within_budget": false, "budget_twd": 7500, "key": "單程拆買省15%+|TPE-BKK|2027-04-03|2027-04-06|THAI＋泰越捷航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 12831, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-20", "p": 12831}], "first_seen": "2026-12-20T12:05:12+08:00", "last_updated": "2026-12-20T12:05:12+08:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "KMJ", "destination_city": "熊本", "country": "日本", "region": "jp_kr", "airline": "中華航空", "depart_date": "2027-01-21", "return_date": "2027-01-24", "depart_time": "14:30→17:30 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-01-22"], "nights": 3, "price_twd": 28293, "original_roundtrip_twd": null, "is_lcc": false, "baggage_fee_twd": 0, "baggage": "直飛｜傳統航空（通常含 23kg 托運）", "price_level": "high", "typical_price_range": [12000, 26000], "hotel_per_person_twd": 5400, "total_package_per_person_twd": 33693, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20KMJ%20from%20TPE%20on%202027-01-21%20through%202027-01-24&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "短線週末請假|TPE-KMJ|2027-01-21|2027-01-24|中華航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 28293, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-22", "p": 28293}], "first_seen": "2026-12-22T12:19:09+08:00", "last_updated": "2026-12-22T12:19:09+08:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "KMJ", "destination_city": "熊本", "country": "日本", "region": "jp_kr", "airline": "國泰航空", "depart_date": "2027-01-21", "return_date": "2027-01-24", "depart_time": "22:25→12:00 (轉機 2 次)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-01-22"], "nights": 3, "price_twd": 26085, "original_roundtrip_twd": null, "is_lcc": false, "baggage_fee_twd": 0, "baggage": "轉機 2 次｜傳統航空（通常含 23kg 托運）", "price_level": "high", "typical_price_range": [12000, 26000], "hotel_per_person_twd": 5400, "total_package_per_person_twd": 31485, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20KMJ%20from%20TPE%20on%202027-01-21%20through%202027-01-24&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "短線週末請假|TPE-KMJ|2027-01-21|2027-01-24|國泰航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 26085, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-22", "p": 26085}], "first_seen": "2026-12-22T12:19:09+08:00", "last_updated": "2026-12-22T12:19:09+08:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "KIX", "destination_city": "大阪", "country": "日本", "region": "jp_kr", "airline": "捷星日本航空", "depart_date": "2027-01-21", "return_date": "2027-01-24", "depart_time": "02:30→06:00 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-01-22"], "nights": 3, "price_twd": 16174, "original_roundtrip_twd": null, "is_lcc": true, "baggage_fee_twd": 1800, "baggage": "直飛｜廉航裸票（來回托運預估 +NT$1,800）", "price_level": "typical", "typical_price_range": [8100, 12000], "hotel_per_person_twd": 6300, "total_package_per_person_twd": 22474, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20KIX%20from%20TPE%20on%202027-01-21%20through%202027-01-24&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "短線週末請假|TPE-KIX|2027-01-21|2027-01-24|捷星日本航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 16174, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-22", "p": 16174}], "first_seen": "2026-12-22T12:19:09+08:00", "last_updated": "2026-12-22T12:19:09+08:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "KIX", "destination_city": "大阪", "country": "日本", "region": "jp_kr", "airline": "樂桃航空", "depart_date": "2027-01-21", "return_date": "2027-01-24", "depart_time": "18:50→22:20 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-01-22"], "nights": 3, "price_twd": 16541, "original_roundtrip_twd": null, "is_lcc": true, "baggage_fee_twd": 1800, "baggage": "直飛｜廉航裸票（來回托運預估 +NT$1,800）", "price_level": "typical", "typical_price_range": [8100, 12000], "hotel_per_person_twd": 6300, "total_package_per_person_twd": 22841, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20KIX%20from%20TPE%20on%202027-01-21%20through%202027-01-24&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "短線週末請假|TPE-KIX|2027-01-21|2027-01-24|樂桃航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 16541, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-22", "p": 16541}], "first_seen": "2026-12-22T12:19:09+08:00", "last_updated": "2026-12-22T12:19:09+08:00"}, {"strategy": "國定連假延伸", "strategy_label": "228 和平紀念日連假請 1 天", "origin": "TPE", "destination": "KIX", "destination_city": "大阪", "country": "日本", "region": "jp_kr", "airline": "樂桃航空", "depart_date": "2027-02-26", "return_date": "2027-03-01", "depart_time": "18:50→22:20 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-02-26"], "nights": 3, "price_twd": 13138, "original_roundtrip_twd": null, "is_lcc": true, "baggage_fee_twd": 1800, "baggage": "直飛｜廉航裸票（來回托運預估 +NT$1,800）", "price_level": "typical", "typical_price_range": [9500, 17000], "hotel_per_person_twd": 6300, "total_package_per_person_twd": 19438, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20KIX%20from%20TPE%20on%202027-02-26%20through%202027-03-01&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "國定連假延伸|TPE-KIX|2027-02-26|2027-03-01|樂桃航空", "status": "unchanged", "previous_price_twd": 13138, "lowest_price_twd": 13138, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-22", "p": 13138}, {"t": "2026-12-22", "p": 13138}], "first_seen": "2026-12-22T12:19:09+08:00", "last_updated": "2026-12-22T12:19:09+08:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "BKK", "destination_city": "曼谷", "country": "泰國", "region": "sea", "airline": "泰越捷航空", "depart_date": "2027-01-21", "return_date": "2027-01-24", "depart_time": "19:50→22:50 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-01-22"], "nights": 3, "price_twd": 13239, "original_roundtrip_twd": null, "is_lcc": true, "baggage_fee_twd": 1800, "baggage": "直飛｜廉航裸票（來回托運預估 +NT$1,800）", "price_level": "typical", "typical_price_range": [7700, 12500], "hotel_per_person_twd": 4200, "total_package_per_person_twd": 17439, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20TPE%20on%202027-01-21%20through%202027-01-24&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 7500, "key": "短線週末請假|TPE-BKK|2027-01-21|2027-01-24|泰越捷航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 13239, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-22", "p": 13239}], "first_seen": "2026-12-22T12:19:09+08:00", "last_updated": "2026-12-22T12:19:09+08:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "BKK", "destination_city": "曼谷", "country": "泰國", "region": "sea", "airline": "長榮航空", "depart_date": "2027-01-21", "return_date": "2027-01-24", "depart_time": "22:30→01:25 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-01-22"], "nights": 3, "price_twd": 13744, "original_roundtrip_twd": null, "is_lcc": false, "baggage_fee_twd": 0, "baggage": "直飛｜傳統航空（通常含 23kg 托運）", "price_level": "typical", "typical_price_range": [7700, 12500], "hotel_per_person_twd": 4200, "total_package_per_person_twd": 17944, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20TPE%20on%202027-01-21%20through%202027-01-24&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 7500, "key": "短線週末請假|TPE-BKK|2027-01-21|2027-01-24|長榮航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 13744, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-22", "p": 13744}], "first_seen": "2026-12-22T12:19:09+08:00", "last_updated": "2026-12-22T12:19:09+08:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "FUK", "destination_city": "福岡", "country": "日本", "region": "jp_kr", "airline": "亞洲航空", "depart_date": "2027-01-21", "return_date": "2027-01-24", "depart_time": "12:00→15:20 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-01-22"], "nights": 3, "price_twd": 19452, "original_roundtrip_twd": null, "is_lcc": false, "baggage_fee_twd": 0, "baggage": "直飛｜傳統航空（通常含 23kg 托運）", "price_level": "typical", "typical_price_range": [8500, 14000], "hotel_per_person_twd": 5700, "total_package_per_person_twd": 25152, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20FUK%20from%20TPE%20on%202027-01-21%20through%202027-01-24&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "短線週末請假|TPE-FUK|2027-01-21|2027-01-24|亞洲航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 19452, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-22", "p": 19452}], "first_seen": "2026-12-22T12:19:09+08:00", "last_updated": "2026-12-22T12:19:09+08:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "FUK", "destination_city": "福岡", "country": "日本", "region": "jp_kr", "airline": "台灣虎航", "depart_date": "2027-01-21", "return_date": "2027-01-24", "depart_time": "06:45→10:00 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-01-22"], "nights": 3, "price_twd": 19880, "original_roundtrip_twd": null, "is_lcc": true, "baggage_fee_twd": 1800, "baggage": "直飛｜廉航裸票（來回托運預估 +NT$1,800）", "price_level": "typical", "typical_price_range": [8500, 14000], "hotel_per_person_twd": 5700, "total_package_per_person_twd": 25580, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20FUK%20from%20TPE%20on%202027-01-21%20through%202027-01-24&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 8500, "key": "短線週末請假|TPE-FUK|2027-01-21|2027-01-24|台灣虎航", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 19880, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-22", "p": 19880}], "first_seen": "2026-12-22T12:19:09+08:00", "last_updated": "2026-12-22T12:19:09+08:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "CNX", "destination_city": "清邁", "country": "泰國", "region": "sea", "airline": "泰國亞洲航空", "depart_date": "2027-01-21", "return_date": "2027-01-24", "depart_time": "18:55→22:00 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-01-22"], "nights": 3, "price_twd": 19488, "original_roundtrip_twd": null, "is_lcc": false, "baggage_fee_twd": 0, "baggage": "直飛｜傳統航空（通常含 23kg 托運）", "price_level": "typical", "typical_price_range": [7900, 13500], "hotel_per_person_twd": 3600, "total_package_per_person_twd": 23088, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20CNX%20from%20TPE%20on%202027-01-21%20through%202027-01-24&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 7500, "key": "短線週末請假|TPE-CNX|2027-01-21|2027-01-24|泰國亞洲航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 19488, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-22", "p": 19488}], "first_seen": "2026-12-22T12:19:09+08:00", "last_updated": "2026-12-22T12:19:09+08:00"}, {"strategy": "短線週末請假", "strategy_label": "週四 18:30+ 下班衝", "origin": "TPE", "destination": "CNX", "destination_city": "清邁", "country": "泰國", "region": "sea", "airline": "中華航空", "depart_date": "2027-01-21", "return_date": "2027-01-24", "depart_time": "07:20→10:25 (直飛)", "return_time": "依實際回程班次", "leave_days": 1, "leave_dates": ["2027-01-22"], "nights": 3, "price_twd": 27306, "original_roundtrip_twd": null, "is_lcc": false, "baggage_fee_twd": 0, "baggage": "直飛｜傳統航空（通常含 23kg 托運）", "price_level": "typical", "typical_price_range": [7900, 13500], "hotel_per_person_twd": 3600, "total_package_per_person_twd": 30906, "google_flights_url": "https://www.google.com/travel/flights?q=Flights%20to%20CNX%20from%20TPE%20on%202027-01-21%20through%202027-01-24&curr=TWD&hl=zh-TW", "is_reverse": false, "is_split": false, "within_budget": false, "budget_twd": 7500, "key": "短線週末請假|TPE-CNX|2027-01-21|2027-01-24|中華航空", "status": "new_low", "previous_price_twd": null, "lowest_price_twd": 27306, "drop_amount_twd": 0, "drop_pct": 0.0, "price_series": [{"t": "2026-12-22", "p": 27306}], "first_seen": "2026-12-22T12:19:09+08:00", "last_updated": "2026-12-22T12:19:09+08:00"}], "fallback_top5": [], "promos": [{"airline": "虎航", "title": "週四／週五早鳥搶購：日韓線單程未稅 NT$1,599 起", "promo_code": "IT2027EARLY", "routes": "桃園 ↔ 沖繩、福岡、大阪、釜山、首爾", "valid_until": "2027-01-15", "url": "https://www.tigerairtw.com/zh-tw/", "source": "curated"}, {"airline": "樂桃", "title": "Simple Peach 週末限時特價：台北↔大阪／沖繩 85 折", "promo_code": "免折扣碼（官網直購）", "routes": "桃園 ↔ 大阪、沖繩", "valid_until": "2027-01-10", "url": "https://www.flypeach.com/tw/um/specials/sale/sale", "source": "curated"}, {"airline": "酷航", "title": "週二閃購 FlyScoot：日韓航線來回含稅省 12%", "promo_code": "SCOOTTW12", "routes": "桃園 ↔ 首爾、東京／轉飛曼谷", "valid_until": "2027-01-20", "url": "https://www.flyscoot.com/zhtw/promotions", "source": "curated"}, {"airline": "越捷", "title": "每週五 0 元機票（不含稅）：越南全航線限時開搶", "promo_code": "VJFRIDAY", "routes": "桃園 ↔ 峴港、富國島、胡志明市、河內", "valid_until": "2027-02-01", "url": "https://www.vietjetair.com/zh-TW/pages/promotions", "source": "curated"}, {"airline": "亞航", "title": "Big Sale 東南亞直飛促銷：台北↔曼谷／清邁單程含稅 NT$2,380 起", "promo_code": "AA2027SEA", "routes": "桃園 ↔ 曼谷、清邁", "valid_until": "2027-01-25", "url": "https://www.airasia.com/zh/tw", "source": "curated"}, {"airline": "華航", "title": "線上旅展早鳥優惠：日韓東南亞指定航線 9 折起", "promo_code": "CI2027WEB", "routes": "桃園／松山 ↔ 沖繩、福岡、大阪、首爾、曼谷、峴港", "valid_until": "2027-01-31", "url": "https://www.china-airlines.com/tw/zh/discover/promotion/current-offer", "source": "curated"}, {"airline": "長榮", "title": "會員專屬：2027 連假早鳥全航線減 NT$500", "promo_code": "EVAMEMBER500", "routes": "桃園／松山 ↔ 日韓、曼谷、河內、胡志明市", "valid_until": "2027-02-15", "url": "https://www.evaair.com/zh-tw/plan-and-book/special-offers/", "source": "curated"}, {"airline": "星宇", "title": "聯名卡／早鳥限定：富國島、峴港、福岡滿額現折 NT$800", "promo_code": "JX2027FLY", "routes": "桃園 ↔ 富國島、峴港、福岡、大阪、曼谷", "valid_until": "2027-01-31", "url": "https://www.starlux-airlines.com/zh-TW/booking/promotions", "source": "curated"}]};
+    let appData = null;
+    let currentTab = "alerts";
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      setTimeout(() => el.classList.remove("show"), 2200);
+    }
+
+    function applyOfflineModeUI() {
+      if (!window.__EMBEDDED_DATA__) return;
+      ["settingsBtn", "refreshFreeBtn", "refreshATierBtn", "refreshBTierBtn", "refreshReverseBtn", "singleSearchBar"].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.style.display = "none";
+      });
+      const emailBtn = document.getElementById("emailBtn");
+      if (emailBtn) emailBtn.textContent = "📋 複製報告 (貼到 Gmail)";
+    }
+
+    async function loadData() {
+      if (window.__EMBEDDED_DATA__) {
+        appData = window.__EMBEDDED_DATA__;
+        applyOfflineModeUI();
+      } else {
+        const res = await fetch("/api/data");
+        appData = await res.json();
+      }
+      updateHeaderAndStats();
+      render();
+    }
+
+    async function manualRefresh(scope = "a_tier") {
+      if (window.__EMBEDDED_DATA__) {
+        showToast("此為離線快照介面，請在伺服器端執行 python3 main.py 更新資料");
+        return;
+      }
+      const btnMap = {
+        free: "refreshFreeBtn",
+        a_tier: "refreshATierBtn",
+        b_tier: "refreshBTierBtn",
+        reverse: "refreshReverseBtn",
+      };
+      const btn = document.getElementById(btnMap[scope] || "refreshATierBtn");
+      const origText = btn.textContent;
+      btn.disabled = true;
+      btn.textContent = "⏳ 執行中...";
+      try {
+        const res = await fetch(`/api/refresh?scope=${scope}`, { method: "POST" });
+        appData = await res.json();
+        updateHeaderAndStats();
+        render();
+        if (scope === "free") showToast("已完成 0 搜尋額度更新（促銷與 AI 分析）！");
+        else if (scope === "b_tier") showToast("已完成其餘 13 城市即時查價！");
+        else if (scope === "reverse") showToast("已完成連假反向與拆買查價！");
+        else showToast("已完成主力 5 城市即時查價！");
+      } finally {
+        btn.disabled = false;
+        btn.textContent = origText;
+      }
+    }
+
+    async function runSingleSearch() {
+      if (window.__EMBEDDED_DATA__) {
+        showToast("此為離線快照介面，請先啟動 python server.py 進行即時查價");
+        return;
+      }
+      const btn = document.getElementById("singleSearchBtn");
+      const destination = document.getElementById("singleCity").value;
+      const depart_date = document.getElementById("singleDep").value;
+      const return_date = document.getElementById("singleRet").value;
+      const nonstop_only = document.getElementById("singleNonstop").checked;
+      if (!depart_date || !return_date || return_date <= depart_date) {
+        showToast("⚠️ 請選擇正確的去程與回程日期");
+        return;
+      }
+      btn.disabled = true;
+      btn.textContent = "⏳ 查價中...";
+      try {
+        const res = await fetch("/api/search-single", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ destination, depart_date, return_date, nonstop_only }),
+        });
+        appData = await res.json();
+        updateHeaderAndStats();
+        render();
+        showToast(`✅ 已完成 ${destination} (${depart_date}~${return_date}) 查價！`);
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "🎯 單點查價 (耗1次)";
+      }
+    }
+
+    function renderFreeLinks() {
+      const cities = [
+        ["OKA", "沖繩"], ["FUK", "福岡"], ["KIX", "大阪"], ["NRT", "東京成田"],
+        ["HND", "東京羽田"], ["NGO", "名古屋"], ["KMJ", "熊本"], ["SDJ", "仙台"],
+        ["HKD", "函館"], ["CTS", "札幌"], ["ICN", "首爾"], ["PUS", "釜山"],
+        ["BKK", "曼谷"], ["CNX", "清邁"], ["DAD", "峴港"], ["PQC", "富國島"],
+        ["SGN", "胡志明市"], ["HAN", "河內"]
+      ];
+      const container = document.getElementById("freeLinksArea");
+      if (!container) return;
+      container.innerHTML = cities.map(([code, name]) => {
+        const q = encodeURIComponent(`Flights to ${code} from TPE`);
+        const url = `https://www.google.com/travel/flights?q=${q}&curr=TWD&hl=zh-TW`;
+        return `<a href="${url}" target="_blank" rel="noopener" style="text-decoration:none;"><button class="btn-outline" style="padding:6px 12px;font-size:13px;">✈️ ${name} (${code})</button></a>`;
+      }).join("");
+    }
+    renderFreeLinks();
+
+    function closeModal(id) {
+      document.getElementById(id).style.display = "none";
+    }
+
+    function openSettingsModal() {
+      if (!appData) return;
+      const settings = appData.settings || { a_tier_cities: ["KIX", "KMJ", "FUK", "BKK", "CNX"], budgets: {} };
+      const meta = appData.destinations_meta || {
+        OKA:{city:"沖繩"}, FUK:{city:"福岡"}, KIX:{city:"大阪"}, NRT:{city:"東京成田"},
+        HND:{city:"東京羽田"}, NGO:{city:"名古屋"}, KMJ:{city:"熊本"}, SDJ:{city:"仙台"},
+        HKD:{city:"函館"}, CTS:{city:"札幌"}, ICN:{city:"首爾"}, PUS:{city:"釜山"},
+        BKK:{city:"曼谷"}, CNX:{city:"清邁"}, DAD:{city:"峴港"}, PQC:{city:"富國島"},
+        SGN:{city:"胡志明市"}, HAN:{city:"河內"}
+      };
+      const grid = document.getElementById("settingsGrid");
+      grid.innerHTML = Object.entries(meta).map(([code, info]) => {
+        const checked = (settings.a_tier_cities || []).includes(code) ? "checked" : "";
+        const budgetVal = (settings.budgets && settings.budgets[code]) || 8500;
+        return `
+          <div style="border:1px solid var(--border);border-radius:10px;padding:10px;display:flex;align-items:center;justify-content:space-between;gap:8px;">
+            <label style="display:flex;align-items:center;gap:6px;font-size:13px;font-weight:600;cursor:pointer;">
+              <input type="checkbox" class="cfg-atier" value="${code}" ${checked} /> ${info.city} (${code})
+            </label>
+            <input type="number" class="cfg-budget" data-code="${code}" value="${budgetVal}" step="500" style="width:88px;padding:4px 6px;font-size:13px;" />
+          </div>
+        `;
+      }).join("");
+      document.getElementById("settingsModal").style.display = "flex";
+    }
+
+    async function saveSettingsModal() {
+      if (window.__EMBEDDED_DATA__) {
+        showToast("離線快照無法儲存後端設定，請啟動 python server.py 後操作");
+        return;
+      }
+      const a_tier_cities = [...document.querySelectorAll(".cfg-atier:checked")].map(el => el.value);
+      const budgets = {};
+      document.querySelectorAll(".cfg-budget").forEach(el => {
+        budgets[el.dataset.code] = Number(el.value) || 8500;
+      });
+      const res = await fetch("/api/settings", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ a_tier_cities, budgets }),
+      });
+      const data = await res.json();
+      if (data.ok) {
+        appData.settings = data.settings;
+        closeModal("settingsModal");
+        showToast("✅ 已儲存主力城市與預算設定！");
+      }
+    }
+
+    function copyGmailDraft() {
+      const records = (appData && appData.records) || [];
+      const sorted = [...records].sort((a, b) => a.price_twd - b.price_twd).slice(0, 8);
+      const lines = [
+        "✈️ 【台灣出發便宜機票監控報告】",
+        `更新時間：${(appData && appData.last_updated) || ""}`,
+        "",
+        appData && appData.ai_summary ? `🤖 Gemini AI 買票分析：\n${appData.ai_summary}\n` : "",
+        "📋 精選低價清單：",
+        ...sorted.map(r => `- ${r.destination_city} (${r.origin}→${r.destination})｜${r.airline}｜${r.depart_date}~${r.return_date}｜NT$${r.price_twd.toLocaleString()}｜${r.google_flights_url}`)
+      ];
+      navigator.clipboard.writeText(lines.filter(Boolean).join("\n")).then(() => {
+        closeModal("gmailModal");
+        showToast("✅ 已複製報告內容，可直接貼進 Gmail 寄出！");
+      });
+    }
+
+    async function sendEmailReport() {
+      if (window.__EMBEDDED_DATA__) {
+        document.getElementById("gmailModal").style.display = "flex";
+        return;
+      }
+      const btn = document.getElementById("emailBtn");
+      btn.disabled = true;
+      btn.textContent = "⏳ 寄信中...";
+      try {
+        const res = await fetch("/api/send-email", { method: "POST" });
+        const data = await res.json();
+        if (data.ok) {
+          showToast(`✅ 已成功寄出 ${data.sent_count} 筆情報到 Gmail！`);
+        } else {
+          showToast(`⚠️ ${data.error || "寄信失敗"}`);
+        }
+      } catch (err) {
+        showToast("⚠️ 無法連線到本機伺服器");
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "📧 寄送 Gmail 報告";
+      }
+    }
+
+    function updateHeaderAndStats() {
+      if (!appData) return;
+      document.getElementById("lastUpdated").textContent =
+        `最後更新時間：${appData.last_updated || "尚未執行"} ｜ 資料模式：${appData.mode || "-"}`;
+      const s = appData.summary || {};
+      document.getElementById("statTotal").textContent = (appData.records || []).length;
+      document.getElementById("statDrops").textContent = s.price_drops_count ?? 0;
+      document.getElementById("statNew").textContent = s.new_lows_count ?? 0;
+      document.getElementById("statPromos").textContent = (appData.promos || []).length;
+      const q = appData.api_quota;
+      const quotaEl = document.getElementById("statQuota");
+      const quotaHintEl = document.getElementById("statQuotaHint");
+      if (q && q.total_searches_left != null) {
+        quotaEl.textContent = `${q.total_searches_left} / ${q.searches_per_month}`;
+        quotaEl.style.color = q.total_searches_left < 30 ? "var(--danger)" : "var(--success)";
+        if (quotaHintEl) {
+          const aCount = (appData.settings?.a_tier_cities?.length) || 5;
+          const perRun = Math.max(1, aCount * 2);
+          if (q.total_searches_left < 20) {
+            quotaHintEl.textContent = "已低於 20 次安全底線，排程自動轉免費模式";
+          } else {
+            const runsLeft = Math.floor((q.total_searches_left - 20) / perRun);
+            quotaHintEl.textContent = `約可再跑 ${runsLeft} 次主力 ${aCount} 城（保留 20 次底線）`;
+          }
+        }
+      } else {
+        quotaEl.textContent = "測試模式";
+        quotaEl.style.color = "var(--muted)";
+        if (quotaHintEl) quotaHintEl.textContent = "";
+      }
+      const aiBox = document.getElementById("aiSummaryBox");
+      if (appData.ai_summary) {
+        const formattedAi = String(appData.ai_summary)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+        aiBox.style.display = "block";
+        aiBox.innerHTML = `<strong>🤖 Gemini AI 本週買票分析：</strong><div style="margin-top:6px;white-space:pre-line;line-height:1.6;">${formattedAi}</div>`;
+      } else {
+        aiBox.style.display = "none";
+      }
+      const dateSelect = document.getElementById("dateFilter");
+      if (dateSelect) {
+        const prevVal = dateSelect.value;
+        const windows = [...new Set((appData.records || []).map(r => `${r.depart_date} ~ ${r.return_date}`))].sort();
+        dateSelect.innerHTML = `<option value="ALL">全部日期</option>` + windows.map(w => `<option value="${w}">${w}</option>`).join("");
+        if (windows.includes(prevVal)) dateSelect.value = prevVal;
+      }
+    }
+
+    function switchTab(tab, btn) {
+      currentTab = tab;
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      document.getElementById("filterBar").style.display = tab === "promos" ? "none" : "flex";
+      render();
+    }
+
+    function copyLineText(item) {
+      const leaveTxt = item.leave_days === 0
+        ? "免請假"
+        : `請假 ${item.leave_days} 天 (${(item.leave_dates || []).join(", ")})`;
+      const text = [
+        `✈️ 【揪團機票情報】${item.destination_city} (${item.origin}→${item.destination})`,
+        `🏷️ 策略：${item.strategy_label || item.strategy}`,
+        `🛫 航空：${item.airline}｜${item.baggage}`,
+        `📅 日期：${item.depart_date} (${item.depart_time}) ~ ${item.return_date} (${item.return_time})`,
+        `🏖️ 請假：${leaveTxt}`,
+        `💰 機票含稅：NT$${item.price_twd.toLocaleString()}`,
+        `🏨 機＋酒預估（雙人房每人分攤）：約 NT$${item.total_package_per_person_twd.toLocaleString()}`,
+        `🔗 訂票搜尋：${item.google_flights_url}`
+      ].join("\n");
+      navigator.clipboard.writeText(text).then(() => showToast("已複製 LINE 揪團文案！"));
+    }
+
+    function copyText(txt) {
+      navigator.clipboard.writeText(txt).then(() => showToast(`已複製：${txt}`));
+    }
+
+    function getEffectivePrice(item) {
+      const includeBag = document.getElementById("baggageToggle") && document.getElementById("baggageToggle").checked;
+      return item.price_twd + (includeBag ? (item.baggage_fee_twd || 0) : 0);
+    }
+
+    function filterDeals(list) {
+      const city = document.getElementById("cityFilter").value;
+      const dateRange = document.getElementById("dateFilter") ? document.getElementById("dateFilter").value : "ALL";
+      const leave = document.getElementById("leaveFilter").value;
+      const maxBudget = Number(document.getElementById("budgetFilter").value) || 999999;
+      const sortBy = document.getElementById("sortFilter") ? document.getElementById("sortFilter").value : "price_asc";
+
+      const filtered = list.filter(item => {
+        if (city !== "ALL" && item.destination_city !== city) return false;
+        if (dateRange !== "ALL" && `${item.depart_date} ~ ${item.return_date}` !== dateRange) return false;
+        if (leave !== "ALL" && String(item.leave_days) !== leave) return false;
+        if (getEffectivePrice(item) > maxBudget) return false;
+        return true;
+      });
+
+      filtered.sort((a, b) => {
+        if (sortBy === "pkg_asc") {
+          const bagA = getEffectivePrice(a) - a.price_twd;
+          const bagB = getEffectivePrice(b) - b.price_twd;
+          return (a.total_package_per_person_twd + bagA) - (b.total_package_per_person_twd + bagB);
+        }
+        if (sortBy === "leave_asc") return a.leave_days - b.leave_days || getEffectivePrice(a) - getEffectivePrice(b);
+        if (sortBy === "drop_desc") return (b.drop_amount_twd || 0) - (a.drop_amount_twd || 0) || getEffectivePrice(a) - getEffectivePrice(b);
+        return getEffectivePrice(a) - getEffectivePrice(b);
+      });
+      return filtered;
+    }
+
+    function renderSparkline(series) {
+      if (!series || series.length < 2) {
+        return `<span style="font-size:11px;color:var(--muted);">📉 走勢：累積中（首次追蹤）</span>`;
+      }
+      const prices = series.map(pt => pt.p);
+      const minP = Math.min(...prices), maxP = Math.max(...prices);
+      const span = Math.max(1, maxP - minP);
+      const w = 96, h = 22;
+      const pts = prices.map((p, i) => {
+        const x = (i / (prices.length - 1)) * w;
+        const y = h - 3 - ((p - minP) / span) * (h - 6);
+        return `${x.toFixed(1)},${y.toFixed(1)}`;
+      }).join(" ");
+      return `<div style="display:flex;align-items:center;gap:6px;font-size:11px;color:var(--muted);"><span>📉 走勢：</span><svg width="${w}" height="${h}"><polyline fill="none" stroke="#0284c7" stroke-width="2" points="${pts}" /></svg><span>(${series.length}次)</span></div>`;
+    }
+
+    function renderInsightBadge(item) {
+      if (!item.price_level && !item.typical_price_range) return "";
+      const map = {
+        low: ["🟢 低於平時行情", "#059669", "#ecfdf5"],
+        typical: ["🟡 符合平時行情", "#b45309", "#fffbeb"],
+        high: ["🔴 高於平時行情", "#dc2626", "#fef2f2"],
+      };
+      const [label, color, bg] = map[item.price_level] || ["⚪ 行情參考", "#64748b", "#f1f5f9"];
+      const rangeStr = Array.isArray(item.typical_price_range) && item.typical_price_range.length === 2
+        ? ` (平時 NT$${item.typical_price_range[0].toLocaleString()}–${item.typical_price_range[1].toLocaleString()})`
+        : "";
+      return `<div style="font-size:11px;padding:3px 8px;border-radius:6px;background:${bg};color:${color};display:inline-block;margin-top:4px;">${label}${rangeStr}</div>`;
+    }
+
+    function renderDeals(deals) {
+      const cardsArea = document.getElementById("cardsArea");
+      const tableArea = document.getElementById("tableArea");
+      const includeBag = document.getElementById("baggageToggle") && document.getElementById("baggageToggle").checked;
+
+      if (!deals.length) {
+        cardsArea.innerHTML = `<div class="banner">目前篩選條件下沒有符合的機票方案，請放寬預算或請假天數試試。</div>`;
+        tableArea.innerHTML = "";
+        return;
+      }
+
+      cardsArea.innerHTML = deals.map((item, idx) => {
+        let statusBadge = `<span class="badge badge-unchanged">持平追蹤</span>`;
+        if (item.within_budget === false) {
+          statusBadge = `<span class="badge" style="background:var(--warn-bg);color:var(--warn);">高於預算 (目標 &lt; ${item.budget_twd?.toLocaleString() || ''})</span>`;
+        } else if (item.status === "price_drop") {
+          statusBadge = `<span class="badge badge-drop">🔥 降價 -NT$${item.drop_amount_twd.toLocaleString()} (${item.drop_pct}%)</span>`;
+        } else if (item.status === "new_low") {
+          statusBadge = `<span class="badge badge-new">✨ 新低價</span>`;
+        }
+
+        const bagAdd = includeBag ? (item.baggage_fee_twd || 0) : 0;
+        const dispPrice = item.price_twd + bagAdd;
+        const dispPkg = item.total_package_per_person_twd + bagAdd;
+        const oldPrice = item.previous_price_twd || item.original_roundtrip_twd;
+        const oldHtml = oldPrice ? `<span class="price-old">NT$${oldPrice.toLocaleString()}</span>` : "";
+        const leaveDates = (item.leave_dates && item.leave_dates.length) ? `(${item.leave_dates.join(", ")})` : "";
+        const bagLabel = bagAdd > 0 ? `<span style="font-size:11px;color:#0369a1;">(已含托運估算)</span>` : "";
+
+        return `
+          <div class="deal-card">
+            <div>
+              <div class="card-top">
+                <span class="badge badge-strategy">${item.strategy_label || item.strategy}</span>
+                ${statusBadge}
+              </div>
+              <div class="dest-title">${item.destination_city} <span style="font-size:14px;color:var(--muted)">(${item.origin} ↔ ${item.destination})</span></div>
+              <div class="sub-info">${item.airline} ｜ ${item.baggage}</div>
+              ${renderInsightBadge(item)}
+            </div>
+
+            <div class="price-box">
+              <div class="price-main">
+                <span class="price-now">NT$${dispPrice.toLocaleString()}</span>
+                ${bagLabel}
+                ${oldHtml}
+              </div>
+              <div class="pkg-est">🏨 機＋酒預估（${item.nights} 晚雙人房每人分攤）：NT$${dispPkg.toLocaleString()}</div>
+              <div style="margin-top:6px;">${renderSparkline(item.price_series)}</div>
+            </div>
+
+            <div class="card-details">
+              <div>🛫 去程：${item.depart_date} (${item.depart_time})</div>
+              <div>🛬 回程：${item.return_date} (${item.return_time})</div>
+              <div>🏖️ 需請假：<strong>${item.leave_days} 天</strong> ${leaveDates}</div>
+            </div>
+
+            <div class="card-actions">
+              <a href="${item.google_flights_url}" target="_blank" rel="noopener">
+                <button class="btn-primary" style="width:100%">前往 Google Flights 訂票</button>
+              </a>
+              <button class="btn-line" onclick='copyLineText(${JSON.stringify(item).replace(/'/g, "&#39;")})'>一鍵複製 LINE 揪團文案</button>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      tableArea.innerHTML = `
+        <table>
+          <thead>
+            <tr>
+              <th>目的地</th>
+              <th>策略</th>
+              <th>航空</th>
+              <th>去程 / 回程</th>
+              <th>請假</th>
+              <th>機票含稅</th>
+              <th>機＋酒每人預估</th>
+              <th>訂票</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${deals.map(item => `
+              <tr>
+                <td><strong>${item.destination_city}</strong> (${item.origin}→${item.destination})</td>
+                <td>${item.strategy_label || item.strategy}</td>
+                <td>${item.airline}</td>
+                <td>${item.depart_date} ~ ${item.return_date}</td>
+                <td>${item.leave_days} 天</td>
+                <td style="color:var(--danger);font-weight:700">NT$${item.price_twd.toLocaleString()}</td>
+                <td>NT$${item.total_package_per_person_twd.toLocaleString()}</td>
+                <td><a href="${item.google_flights_url}" target="_blank" rel="noopener">Google Flights</a></td>
+              </tr>
+            `).join("")}
+          </tbody>
+        </table>
+      `;
+    }
+
+    function renderPromos() {
+      const promos = appData.promos || [];
+      document.getElementById("bannerArea").innerHTML = "";
+      document.getElementById("tableArea").innerHTML = "";
+      document.getElementById("cardsArea").innerHTML = promos.map(p => `
+        <div class="deal-card">
+          <div>
+            <div class="card-top">
+              <span class="badge badge-strategy">${p.airline}</span>
+              <span class="badge badge-unchanged">效期至 ${p.valid_until}</span>
+            </div>
+            <div class="dest-title" style="font-size:16px;margin-top:8px;">${p.title}</div>
+            <div class="sub-info">適用航線：${p.routes}</div>
+          </div>
+          <div class="price-box">
+            <div class="pkg-est">折扣碼：<strong>${p.promo_code}</strong></div>
+          </div>
+          <div class="card-actions">
+            <a href="${p.url}" target="_blank" rel="noopener">
+              <button class="btn-primary" style="width:100%">前往官網活動頁</button>
+            </a>
+            <button class="btn-outline" onclick="copyText('${p.promo_code}')">複製折扣碼</button>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function render() {
+      if (!appData) return;
+      const bannerArea = document.getElementById("bannerArea");
+      const records = appData.records || [];
+
+      if (currentTab === "promos") {
+        renderPromos();
+        return;
+      }
+
+      if (currentTab === "alerts") {
+        const alerts = records.filter(r => r.status === "price_drop" || r.status === "new_low");
+        if (alerts.length > 0) {
+          bannerArea.innerHTML = "";
+          renderDeals(filterDeals(alerts));
+        } else {
+          const top5 = appData.fallback_top5 && appData.fallback_top5.length
+            ? appData.fallback_top5
+            : [...records].sort((a, b) => a.price_twd - b.price_twd).slice(0, 5);
+          bannerArea.innerHTML = `<div class="banner">⭐ 本次查價無新增降價，自動為您顯示資料庫「精選推薦 5 方案」作為保底推薦：</div>`;
+          renderDeals(filterDeals(top5));
+        }
+      } else if (currentTab === "reverse") {
+        bannerArea.innerHTML = "";
+        const rev = records.filter(r => r.is_reverse || r.is_split);
+        renderDeals(filterDeals(rev));
+      }
+    }
+
+    loadData();
+  </script>
+</body>
+</html>
